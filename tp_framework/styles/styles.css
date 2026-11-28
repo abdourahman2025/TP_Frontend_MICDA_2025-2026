@@ -1,0 +1,129 @@
+/*navbar*/
+.navbar-senegal{
+background-color:#193b55 ;
+padding: 12px 0;
+
+}
+.brand{
+    font-size: 28px;
+    color: white !important;
+    text-decoration: none;
+}
+.navbar-senegal .navlink{
+    color: white;
+    font-size: 16px;
+    padding: 12px 18px !important;
+    margin-left: 5px;
+    border-radius: 8px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.navbar-senegal .navlink:hover{
+    background-color: #087cf0;
+    color: white;
+}
+/*section1*/
+.sec1{
+    min-height: 80vh;
+    width: 100%;
+
+    background-image:
+        linear-gradient(
+            rgba(6, 101, 184, 0.45),
+            rgba(8, 112, 204, 0.45)
+        ),
+        url("../img/plam.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: absolute;
+    
+}
+.dec{
+     padding: 25px 30px;
+    border-radius: 10px;
+    max-width: 920px;
+    color: white;
+    background-color: #193b55;
+      margin-top: 10%;
+
+    
+
+}
+.dec h1{
+    font-size: 52px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+.dec p{
+     font-size: 23px;
+    margin-bottom: 20px;
+}
+.btn-explorer{
+     font-size: 22px;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+
+/* Images */
+.destinations .card img {
+    width: 100%;
+    height: 263px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Titres */
+.destinations .card-title {
+    font-size: 30px;
+    font-weight: bold;
+    color: #263b50;
+}
+
+/* Paragraphes */
+.destinations .card-text {
+    font-size: 18px;
+    line-height: 1.55;
+    color: #34495e;
+}
+
+/* Boutons */
+.destinations .btn {
+    font-size: 18px;
+    padding: 10px 16px;
+    border-radius: 8px;
+}
+
+.col-sm-4{
+   justify-content: center;
+   text-align: center;
+}
+.sec3{
+    margin-top: 25px;
+     max-width: 206vh;
+     background-color: rgb(220, 235, 235);
+      padding: 20px 28px !important;
+}
+footer{
+    display: flex;
+    justify-content: space-between;
+     background-color:#193b55 ;
+     padding: 12px;
+     color: white;
+}
+h6{
+    margin-left: 20%;
+      padding: 12px 18px !important;
+}
+.liv{
+   
+    font-size: 16px;
+    padding: 12px 18px !important;
+    margin-left:30%;
+}
+.infs{
+     color: white;
+     margin: 10px;
+}
