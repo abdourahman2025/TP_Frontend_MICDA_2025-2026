@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil UN-CHK</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+     <!-- 1. En-tête : logo + menu -->
+    <header>
+         <a href="#"><img src="images/Logo_UN-Horizontal.png" alt="Logo UN-CHK" class="logo"></a>
+        <nav>
+            <ul>
+                <li><a href="#" class="actif">ACCUEIL</a></li>
+                <li><a href="#">INSTITUTION</a></li>
+                <li><a href="#">FORMATIONS</a></li>
+                <li><a href="#">ACTUALITÉS</a></li>
+                <li><a href="#">RECHERCHE</a></li>
+                <li><a href="#">VIE ÉTUDIANTE</a></li>
+                <li><a href="#">SERVICE À LA COMMUNAUTÉ</a></li>
+                <li><a href="#">CONTACT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- 2. Carrousel : grandes images qui défilent -->
+    <section class="carrousel">
+          <img src="images/Banner-Octobre-Rose-2026.jpg" alt="Octobre Rose" class="slide active">
+        <img src="images/Bannersite_AAC-MEDITS-2026-5.jpg" alt="Master MEDITS" class="slide">
+        <img src="images/Banner-Master-LEPRAD-2026.png" alt="Master LEPRAD" class="slide">
+
+        <button class="fleche gauche" id="precedent">&#10094;</button>
+        <button class="fleche droite" id="suivant">&#10095;</button>
+    </section>
+
+    <!-- 3. Boutons Nos formations / Admission -->
+    <section class="boutons">
+       <a href="#" class="gros-bouton orange">
+            <span class="icone">&#127891;</span>
+            NOS FORMATIONS
+        </a>
+        <a href="#" class="gros-bouton bleu">
+            <span class="icone">&#128221;</span>
+            ADMISSION
+        </a>
+    </section>
+
+    <!-- 4. Onglets Vision / Valeurs / Axes stratégiques -->
+    <section class="onglets">
+         <h2><a href="#">Vision</a></h2>
+        <h2><a href="#">Valeurs</a></h2>
+        <h2><a href="#">Axes Stratégiques</a></h2>
+    </section>
+
+    <!-- 5. Actualités -->
+    <section class="actualites">
+         <h2 class="titre-bande">ACTUALITÉS</h2>
+
+        <div class="actu-contenu">
+            <!-- Colonne gauche : les articles -->
+            <div class="articles">
+                <article class="carte">
+                    <img src="images/CHK26.png" alt="Cheikh Hamidou Kane">
+                    <h3>Rappel à Dieu de M. Cheikh Hamidou KANE, parrain de l'UN-CHK</h3>
+                    <p class="date">4 octobre 2026</p>
+                    <p>L'Université numérique Cheikh Hamidou Kane (UN-CHK) a appris avec une profonde affliction le rappel à Dieu de son illustre parrain, Monsieur Cheikh Hamidou…</p>
+                    <a href="#" class="lire">Lire la suite</a>
+                </article>
+
+                <article class="carte">
+                    <img src="images/OUYA.jpeg" alt="Pr Samuel OUYA">
+                    <h3>Pr Samuel OUYA, nommé président de la commission « Innovations pédagogiques, Transition numérique et IA » de la C2R d'Afrique de l'Ouest</h3>
+                    <p class="date">2 octobre 2026</p>
+                    <p>Le Professeur Samuel OUYA, Recteur de l'Université numérique Cheikh Hamidou Kane (UN-CHK), a été nommé à la présidence de la Commission « Innovations…</p>
+                    <a href="#" class="lire">Lire la suite</a>
+                </article>
+            </div>
+
+            <!-- Colonne droite : les communiqués -->
+            <aside class="communiques">
+                <h3>COMMUNIQUÉS</h3>
+                <ul>
+                    <li><a href="#">Lancement officiel du premier rapport national sur l'IA générative dans l'enseignement supérieur sénégalais par le groupe de recherche ALIVE</a><span>14 octobre 2026</span></li>
+                    <li><a href="#">Prolongation – appel à candidatures pour une admission au Master international « Métiers de l'Édition Scientifique » (MEDITS)</a><span>1 octobre 2026</span></li>
+                    <li><a href="#">Prolongation exceptionnelle des phases 1 et 2 des appels à candidatures pour le recrutement d'auditeurs en formation continue</a><span>30 septembre 2026</span></li>
+                    <li><a href="#">Suspension temporaire de l'accès à Scholarvox International</a><span>30 septembre 2026</span></li>
+                </ul>
+            </aside>
+        </div>
+    </section>
+
+    <!-- 6. UN-CHK en chiffres -->
+    <section class="chiffres">
+        <h2 class="titre-bande">UN-CHK EN CHIFFRES</h2>
+        <div class="blocs">
+            <div class="bloc vert">
+                <strong>1ère</strong>
+                <span>UNIVERSITÉ PUBLIQUE NUMÉRIQUE</span>
+            </div>
+            <div class="bloc jaune">
+                <strong>19</strong>
+                <span>LICENCES</span>
+            </div>
+            <div class="bloc bleu-clair">
+                <strong>26</strong>
+                <span>MASTERS</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Compteurs : étudiants, PATS, enseignants, tuteurs -->
+    <section class="compteurs">
+        <div class="compteur">
+            <strong class="nombre" data-cible="73797">0</strong>
+            <span>ÉTUDIANTS</span>
+        </div>
+        <div class="compteur">
+            <strong class="nombre" data-cible="425">0</strong>
+            <span>PATS</span>
+        </div>
+        <div class="compteur">
+            <strong class="nombre" data-cible="536">0</strong>
+            <span>ENSEIGNANTS ASSOCIÉS</span>
+        </div>
+        <div class="compteur">
+            <strong class="nombre" data-cible="638">0</strong>
+            <span>TUTEURS</span>
+        </div>
+        <a href="#" class="plus-chiffres">Plus de chiffres</a>
+    </section>
+
+    <!-- 8. Vie estudiantine -->
+    <section class="vie-etudiante">
+        <div class="vie-texte">
+            <h2>Vie estudiantine</h2>
+            <a href="#" class="bouton-blanc">En savoir plus</a>
+        </div>
+        <div class="vie-carte">
+            <img src="images/coupe-recteur.jpg" alt="Coupe du Recteur">
+            <p class="vie-etiquette">Coupe du Recteur</p>
+            <h3>Nos étudiants créent une communauté dynamique et inclusive</h3>
+        </div>
+    </section>
+
+    <!-- 9. Pied de page -->
+    <footer>
+         <div class="footer-colonnes">
+            <div>
+                <h4>A PROPOS DE L'UN-CHK</h4>
+                <a href="#">Présentation</a>
+                <a href="#">Gouvernance</a>
+                <a href="#">Organigramme</a>
+                <a href="#">Directions et Pôles</a>
+            </div>
+            <div>
+                <h4>NOS FORMATIONS</h4>
+                <a href="#">Formation initiale</a>
+                <a href="#">Formation continue</a>
+            </div>
+            <div>
+                <h4>LIENS UTILES</h4>
+                <a href="#">MESRI</a>
+                <a href="#">ANSTS</a>
+                <a href="#">CAMES</a>
+                <a href="#">ANAQ-Sup</a>
+                <a href="#">AUF</a>
+            </div>
+            <div>
+                <h4>CONTACT</h4>
+                <address>
+                    Cité du savoir – Diamniadio, Castors,<br>
+                    avenue Bourguiba, rue n°13<br><br>
+                    <strong>+221 30 108 41 53 – contact@unchk.edu.sn</strong>
+                </address>
+            </div>
+        </div>
+
+        <div class="reseaux">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+        <p class="slogan">Foo Nekk Foofu La !</p>
+
+        <div class="copyright">
+            <p>Copyright © 2025 UN-CHK. Tous les droits sont réservés.</p>
+            <a href="#" id="haut">&#8963;</a>
+        </div>
+    </footer>
+</body>
+</html>

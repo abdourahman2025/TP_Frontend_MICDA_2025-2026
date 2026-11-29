@@ -1,0 +1,373 @@
+/* Police Rubik (Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap');
+
+/* Réglages généraux */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Rubik', sans-serif;
+    color: #292929;
+}
+
+/* ===== 1. En-tête ===== */
+header {
+    display: flex;                  /* met le logo et le menu côte à côte */
+    justify-content: space-between; /* logo à gauche, menu à droite */
+    align-items: center;            /* centre verticalement */
+    padding: 10px 40px;
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    position: sticky;               /* l'en-tête reste en haut quand on descend */
+    top: 0;
+    z-index: 100;
+}
+.logo {
+    height: 47px;
+}
+nav ul {
+    display: flex;      /* met les éléments du menu en ligne */
+    list-style: none;   /* enlève les puces de la liste */
+    gap: 5px;
+}
+nav a {
+    display: block;
+    padding: 12px 10px;
+    text-decoration: none;  /* enlève le soulignement */
+    color: #292929;
+    font-size: 13px;
+    font-weight: 500;
+}
+nav a:hover,
+nav a.actif {
+    background-color: #0073b7;  /* bleu UN-CHK */
+    color: white;
+}
+
+/* ===== 2. Carrousel ===== */
+.carrousel {
+    position: relative;   /* permet de placer les flèches par-dessus */
+    width: 100%;
+    height: 500px;
+    overflow: hidden;     /* cache ce qui dépasse */
+}
+.slide {
+    position: absolute;   /* les images sont empilées les unes sur les autres */
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* l'image remplit le cadre sans être déformée */
+    opacity: 0;           /* invisible par défaut */
+    transition: opacity 0.8s;  /* fondu entre les images */
+}
+.slide.active {
+    opacity: 1;           /* seule l'image active est visible */
+}
+.fleche {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.4);
+    color: white;
+    border: none;
+    font-size: 28px;
+    padding: 12px 18px;
+    cursor: pointer;
+}
+.fleche:hover {
+    background-color: #0073b7;
+}
+.gauche { left: 15px; }
+.droite { right: 15px; }
+
+/* ===== 3. Boutons ===== */
+.boutons {
+    display: flex;               /* les deux boutons côte à côte */
+    gap: 20px;
+    padding: 40px;
+    background-color: #fafafa;
+}
+.gros-bouton {
+    flex: 1;                     /* chaque bouton prend la moitié de la largeur */
+    display: flex;
+    flex-direction: column;      /* icône au-dessus du texte */
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    height: 220px;
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 700;
+    transition: transform 0.3s;
+}
+.gros-bouton:hover {
+    transform: scale(1.03);      /* petit effet de zoom au survol */
+}
+.icone {
+    font-size: 50px;
+}
+.orange { background-color: #f7941d; }
+.bleu   { background-color: #0073b7; }
+
+/* ===== 4. Vision / Valeurs / Axes ===== */
+.onglets {
+    display: flex;
+    justify-content: center;     /* centre les 3 liens */
+    gap: 60px;
+    padding: 20px;
+}
+.onglets a {
+    color: #292929;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 500;
+    border-bottom: 3px solid transparent;
+    padding-bottom: 5px;
+}
+.onglets a:hover {
+    color: #0073b7;
+    border-bottom-color: #0073b7;  /* soulignement bleu au survol */
+}
+
+/* ===== 5. Actualités ===== */
+.titre-bande {
+    background-color: #ededed;   /* bande grise du titre */
+    text-align: center;
+    padding: 30px;
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+.actu-contenu {
+    display: flex;
+    gap: 30px;
+    padding: 40px;
+}
+.articles {
+    flex: 2;                     /* les articles prennent 2/3 de la largeur */
+    display: flex;
+    gap: 25px;
+}
+.carte {
+    flex: 1;
+    background-color: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding-bottom: 20px;
+}
+.carte img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+.carte h3,
+.carte p,
+.carte .lire {
+    margin: 12px 18px;
+}
+.carte h3 {
+    font-size: 17px;
+}
+.date {
+    color: #888;
+    font-size: 13px;
+}
+.lire {
+    display: inline-block;
+    color: #0073b7;
+    font-weight: 500;
+    text-decoration: none;
+}
+.lire:hover {
+    text-decoration: underline;
+}
+.communiques {
+    flex: 1;                     /* les communiqués prennent 1/3 */
+    border: 1px solid #ddd;
+    padding: 20px;
+}
+.communiques h3 {
+    color: #15983a;              /* vert UN-CHK */
+    margin-bottom: 15px;
+}
+.communiques ul {
+    list-style: none;
+}
+.communiques li {
+    border-bottom: 1px solid #eee;
+    padding: 12px 0;
+}
+.communiques li a {
+    display: block;
+    color: #15983a;
+    text-decoration: none;
+    font-size: 14px;
+}
+.communiques li span {
+    color: #888;
+    font-size: 12px;
+}
+
+/* ===== 6. En chiffres ===== */
+.blocs {
+    display: flex;
+}
+.bloc {
+    flex: 1;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;   /* texte en bas du bloc */
+    padding: 30px;
+    color: #292929;
+}
+.bloc strong {
+    font-size: 70px;
+}
+.bloc span {
+    font-size: 16px;
+    font-weight: 500;
+}
+.vert       { background-color: #15983a; color: white; }
+.jaune      { background-color: #fdc020; }
+.bleu-clair { background-color: #c9d3f8; }
+
+/* ===== 7. Compteurs ===== */
+.compteurs {
+    display: flex;
+    flex-wrap: wrap;             /* permet au lien de passer à la ligne */
+    justify-content: space-around;
+    background-color: #fafafa;
+    padding: 40px 20px 20px;
+    text-align: center;
+}
+.compteur {
+    display: flex;
+    flex-direction: column;
+}
+.nombre {
+    font-size: 40px;
+    color: #292929;
+}
+.compteur span {
+    font-size: 13px;
+    color: #666;
+}
+.plus-chiffres {
+    width: 100%;                 /* prend toute la ligne, donc passe en dessous */
+    margin-top: 25px;
+    color: #f7941d;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* ===== 8. Vie estudiantine ===== */
+.vie-etudiante {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background-color: #15983a;   /* vert UN-CHK */
+    padding: 60px 40px;
+}
+.vie-texte {
+    flex: 1;
+}
+.vie-texte h2 {
+    color: white;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+.bouton-blanc {
+    display: inline-block;
+    background-color: white;
+    color: #15983a;
+    padding: 12px 28px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.vie-carte {
+    flex: 2;
+    background-color: white;
+}
+.vie-carte img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+.vie-etiquette {
+    color: #15983a;
+    font-weight: 500;
+    margin: 15px 20px 5px;
+}
+.vie-carte h3 {
+    margin: 0 20px 20px;
+}
+
+/* ===== 9. Pied de page ===== */
+footer {
+    background-color: #f7f7f7;
+}
+.footer-colonnes {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);   /* 4 colonnes égales */
+    gap: 30px;
+    padding: 50px 40px;
+}
+footer h4 {
+    color: #0073b7;
+    margin-bottom: 20px;
+}
+.footer-colonnes a {
+    display: block;
+    color: #292929;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+.footer-colonnes a:hover {
+    color: #0073b7;
+}
+address {
+    font-style: normal;      /* <address> est en italique par défaut */
+    line-height: 1.6;
+}
+.reseaux {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+    background-color: white;
+}
+.reseaux a {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;      /* transforme le carré en cercle */
+    background-color: #0073b7;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+.slogan {
+    text-align: center;
+    color: #0073b7;
+    font-style: italic;
+    font-weight: 700;
+    font-size: 22px;
+    padding: 10px 0 25px;
+    background-color: white;
+}
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0073b7;
+    color: white;
+    padding: 25px 40px;
+}
+#haut {
+    color: white;
+    font-size: 40px;
+    text-decoration: none;
+}
+
