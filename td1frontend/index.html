@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UNCHK – Université numérique Cheikh Hamidou Kane</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="logo" href="#" aria-label="UNCHK accueil">
+    <svg viewBox="0 0 56 40" aria-hidden="true"><path d="M4 6v18a8 8 0 0 0 16 0V6" fill="none" stroke="#0a77b8" stroke-width="5"/><path d="M22 34V16a8 8 0 0 1 16 0v18" fill="none" stroke="#e07b1f" stroke-width="5"/><path d="M40 6v18a8 8 0 0 0 14 5" fill="none" stroke="#1f9d3a" stroke-width="5"/></svg>
+    <span><small>Université numérique</small><b>CHEIKH HAMIDOU KANE</b></span>
+  </a>
+  <nav id="nav" aria-label="Navigation principale">
+    <div><a class="active" href="#">Accueil</a></div>
+    <div><a class="has" href="#">Institution</a><div class="sub"><a href="#">Présentation</a><a href="#">Gouvernance</a><a href="#">Partenaires</a></div></div>
+    <div><a class="has" href="#">Formations</a><div class="sub"><a href="#">Licences</a><a href="#">Masters</a><a href="#">Certificats</a><a href="#">Formation continue</a></div></div>
+    <div><a href="#actus">Actualités</a></div>
+    <div><a class="has" href="#">Recherche</a><div class="sub"><a href="#">Laboratoires</a><a href="#">Publications</a></div></div>
+    <div><a class="has" href="#">Vie étudiante</a><div class="sub"><a href="#">Espace numérique</a><a href="#">Bibliothèque</a><a href="#">Associations</a></div></div>
+    <div><a class="has" href="#">Service à la communauté</a><div class="sub"><a href="#">Centres d'accès</a><a href="#">Support</a></div></div>
+    <div style="flex-basis:100%;height:0"></div>
+    <div><a href="#contact" style="padding:0 10px 8px;font-size:11px;margin-top:-30px">Contact</a></div>
+  </nav>
+  <div class="tools">
+    <button class="menu" id="burger" aria-expanded="false">MENU <i>&#9776;</i></button>
+    <button class="search" aria-label="Rechercher"><span>&#128269;</span></button>
+  </div>
+</header>
+
+<main>
+<div class="hero" aria-roledescription="carrousel">
+  <div class="thumbs" id="thumbs">
+    <button class="t1 on" aria-label="Diapositive 1"></button>
+    <button class="t2" aria-label="Diapositive 2"></button>
+    <button class="t3" aria-label="Diapositive 3"></button>
+    <button class="t4" tabindex="-1" aria-hidden="true"></button>
+  </div>
+  <button class="arrow prev" id="prev" aria-label="Précédent">&#8249;</button>
+  <div class="stage" id="stage">
+    <article class="slide on">
+      <div>
+        <h2>APPEL À CANDIDATURES</h2>
+        <h3>Recrutement d'auditeurs pour la formation continue</h3>
+        <div class="sub2">Année académique 2025/2026</div>
+        <span class="pill r">Prolongation jusqu'au</span>
+        <span class="pill n">samedi 03 octobre à 23h59</span>
+        <p class="phases"><b>Phase 1</b> : Licence 1 et Master 1<br><b>Phase 2</b> : Licence 2 et 3, Master 2,<br>Certificats et Capacité 2 en Droit</p>
+      </div>
+      <div class="right">
+        <div class="person" aria-hidden="true"></div>
+        <div class="big">FORMATION <b>100%</b></div>
+        <div class="tag">en ligne</div>
+        <div class="green">Accessible où que vous soyez</div>
+        <a class="cta" href="https://admission.unchk.sn">Postulez ici<small>https://admission.unchk.sn</small></a>
+      </div>
+    </article>
+    <article class="slide alt s2">
+      <div><h2>Vie étudiante</h2><p>Découvrez les services, les associations et les événements qui rythment la vie des étudiants de l'UNCHK.</p></div>
+    </article>
+    <article class="slide alt s3">
+      <div><h2>Innovation numérique</h2><p>Des campus virtuels, des ressources en ligne et des parcours pensés pour apprendre à distance.</p></div>
+    </article>
+  </div>
+  <button class="arrow next" id="next" aria-label="Suivant">&#8250;</button>
+</div>
+
+<section class="block" id="actus">
+  <h2>Actualités</h2>
+  <div class="cards">
+    <article class="card"><div class="img"></div><div class="t"><h3>Ouverture des candidatures 2025/2026</h3><p>La période de candidature pour la formation continue est prolongée.</p><a class="more" href="#">Lire la suite</a></div></article>
+    <article class="card"><div class="img"></div><div class="t"><h3>Rentrée des Masters</h3><p>Informations pratiques pour les auditeurs de Master 1 et Master 2.</p><a class="more" href="#">Lire la suite</a></div></article>
+    <article class="card"><div class="img"></div><div class="t"><h3>Nouveaux certificats</h3><p>Des certificats professionnalisants 100 % en ligne.</p><a class="more" href="#">Lire la suite</a></div></article>
+  </div>
+</section>
+
+<div class="stats">
+  <div><b data-n="100">0</b><span>% en ligne</span></div>
+  <div><b data-n="3">0</b><span>cycles : Licence, Master, Certificats</span></div>
+  <div><b data-n="24">0</b><span>h/24 d'accès aux cours</span></div>
+</div>
+</main>
+
+<footer id="contact">
+  <div><b>Université numérique Cheikh Hamidou Kane</b><br>Dakar, Sénégal</div>
+  <div>Contact : <a href="#">contact@unchk.sn</a></div>
+  <div>© 2026 UNCHK.Tous les droits sont réservés.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
