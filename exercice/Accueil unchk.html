@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accueil - UN-CHK</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+.navbar{height:80px;background:#fff;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:9999;padding:0 20px}
+.logo img{height:45px}
+#mainNav{display:flex;flex:1;justify-content:center;height:100%}
+.menu{display:flex!important;list-style:none;height:100%;flex-direction:row!important}
+.menu>li{position:relative;display:flex;align-items:center;padding:0 12px;font-size:11px;font-weight:800;white-space:nowrap;cursor:pointer;border-bottom:3px solid transparent}
+.menu>li:hover{background:#f6f6f6;border-bottom:3px solid #0a6bb5}
+.menu a{color:#000;text-decoration:none}
+.dropdown{position:absolute;top:100%;left:0;background:#fff;min-width:360px;box-shadow:0 12px 30px rgba(0,0,0,.2);display:none;flex-direction:column;z-index:10000}
+.menu>li:hover .dropdown{display:flex}
+.dropdown a{padding:12px 16px;font-size:13px;font-weight:500;text-transform:none;border-bottom:1px solid #eee;color:#222}
+.dropdown a:hover{background:#f5f9ff;color:#0a6bb5}
+.sub{position:absolute;left:100%;top:0;background:#fff;min-width:380px;box-shadow:12px 0 30px rgba(0,0,0,.2);display:none;flex-direction:column}
+.has{position:relative}
+.has:hover .sub{display:flex}
+.right-menu{display:flex;align-items:center;gap:12px}
+.btn-menu{font-size:13px;font-weight:800;cursor:pointer;padding:10px 16px;border:1px solid #111}
+.btn-menu:hover{background:#111;color:#fff}
+.btn-search{font-size:20px;cursor:pointer}
+</style>
+</head>
+<body>
+  <nav class="navbar">
+<div class="logo"><img src="k.png"></div>
+<div id="mainNav">
+<ul class="menu">
+<li><a href="https://www.unchk.sn/accueil">ACCUEIL</a>
+
+</li>
+
+<li>INSTITUTION
+<div class="dropdown">
+<a href="https://www.unchk.sn/mot-du-recteur/">Mot du Recteur</a>
+
+<a href="https://www.unchk.sn/presentation/">Présentation</a>
+
+<a href="https://www.unchk.sn/dates-marquantes/">Dates Marquantes</a>
+<a href="https://www.unchk.sn/historique-et-parrain/">Historique et parrain</a>
+
+
+<a href="https://www.unchk.sn/gouvernance/">Gouvernance</a>
+
+<a href="https://www.unchk.sn/conseil-administration/">Conseil d’administration</a>
+<a href="https://www.unchk.sn/conseil-academique/">Conseil Académique</a>
+<a href="https://www.unchk.sn/recteur/">Recteur</a>
+<a href="https://www.unchk.sn/secretaire-general/">Secrétaire Général</a>
+
+<a href="https://www.unchk.sn/organigramme/">Organigramme</a>
+<a href="https://www.unchk.sn/universite-en-chiffres/">L’Université en chiffres</a>
+<a href="https://www.unchk.sn/directions-poles/">Directions & Pôles</a>
+</div>
+</li>
+
+<li><a href="https://www.unchk.sn/formations/">FORMATIONS</a>
+
+
+<div class="dropdown">
+<div class="has"><a href="#">Formation initiale ›</a>
+<div class="sub">
+<a href="https://www.unchk.sn/pole-lshe/">PÔLE LSHE</a>
+<a href="https://www.unchk.sn/pole-seja/">PÔLE SEJA</a>
+<a href="https://www.unchk.sn/pole-stn/">PÔLE STN</a>
+</div>
+</div>
+<a href="https://www.unchk.sn/nos-formations/formation-continue/">Formation continue</a>
+<a href="https://www.unchk.sn/modele-pedagogique/">Modèle pédagogique</a>
+<a href="https://admission.unchk.sn">Admission</a>
+</div>
+</li>
+<li><a href="https://www.unchk.sn/actualites/">ACTUALITÉS</a></li>
+
+<li><a href="https://www.unchk.sn/recherch/">RECHERCHE</a>
+
+<div class="dropdown">
+<a href="https://www.unchk.sn/pied/">Pôle Innovation et Expertise (PIED)</a>
+<a href="https://www.unchk.sn/chercheurs/">Chercheurs</a>
+<a href="https://www.unchk.sn/ecole-doctorale/">École Doctorale (ED)</a>
+<a href="https://www.unchk.sn/ressources-numeriques/">Ressources numériques</a>
+</div>
+</li>
+
+<li><a href="https://www.unchk.sn/vie etudiante/">VIE ÉTUDIANTE</a>
+
+
+<div class="dropdown">
+<a href="https://www.unchk.sn/representation-estudiantine/">Représentation estudiantine</a>
+<a href="#">BENO, CRENO, FNE-UN</a>
+<a href="https://www.unchk.sn/vie-associative/">Vie associative</a>
+<a href="#">MSE-UNCHK</a>
+<a href="https://www.unchk.sn/asc-eno/">ASC ENO</a>
+</div>
+</li>
+
+<li><a href="https://www.unchk.sn/service a la communaute/">SERVICE À LA COMMUNAUTÉ</a>
+
+<div class="dropdown">
+<a href="https://www.unchk.sn/sac-acteurs-internes/">S.A.C acteurs internes</a>
+<a href="https://www.unchk.sn/sac-curricula/">S.A.C curricula</a>
+<a href="https://www.unchk.sn/sac-communautes/">S.A.C communautés</a>
+</div>
+</li>
+<li><a href="https://www.unchk.sn/contact/">CONTACT</a></li>
+</ul>
+</div>
+<div class="right-menu">
+<div class="btn-menu">MENU ≡</div>
+<div class="btn-search"></div>
+</div>
+</nav>
+<li><a href="https://www.unchk.sn/accueil/"><h1 style="text-align: center; margin-top: 200px;color: blue;">BIENVENU SUR LA PAGE D'ACCUEIL UNCHK</h1></a></li>
+
+
+
+</body>
+</html>
