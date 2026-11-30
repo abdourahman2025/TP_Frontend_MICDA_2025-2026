@@ -1,5 +1,7 @@
 # TP Frontend — Master MICDA 2025-2026
 
+# Etudiante : Daba DIENG - Email : daba.dieng5@unchk.edu.sn
+
 Ce repository est destiné au dépôt des projets de TP Frontend des étudiants du Master MICDA.
 
 ## Consignes
