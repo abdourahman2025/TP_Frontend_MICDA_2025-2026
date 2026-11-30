@@ -1,0 +1,52 @@
+body {
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.menu {
+    background-color: #1b3350;
+}
+
+/* Bannière avec l'image en fond */
+.banniere {
+    background-image: url("img/senegal.jpg");
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+}
+
+
+.encadre {
+    background-color: rgba(27, 51, 80, 0.75);
+    max-width: 820px;
+}
+
+.carte-img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.titre-carte {
+    color: #1b3350;
+}
+
+.fond-vert {
+    background-color: #defce8;
+}
+
+.fond-bleu {
+    background-color: #deecfc;
+}
+
+.fond-jaune {
+    background-color: #fcf4de;
+}
+
+/* Bande grise des 3 atouts */
+.atouts {
+    background-color: #edf1f5;
+}
+
+/* Pied de page bleu marine, comme le menu */
+.pied-de-page {
+    background-color: #1b3350;
+}
