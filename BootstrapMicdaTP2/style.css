@@ -1,0 +1,101 @@
+.navbar {
+  background-color: rgba(8, 18, 44, 0.75); /* Un peu plus transparent pour mieux voir l'effet verre */
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 5;
+}
+
+.banniere {
+  background-image: url(img/image_20f74300.jpg);
+  min-height: 70vh;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+
+  /* Centre verticalement la boîte sans utiliser "top: 25%" */
+  display: flex;
+  align-items: center;
+  padding-top: 30px;    /* Espace de sécurité pour ne jamais passer sous la navbar */
+  padding-bottom: 10px; /* Espace de sécurité en bas sur mobile */
+}
+
+.card-bann {
+  background-color: rgba(8, 18, 44, 0.8);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  transition: background-color 0.3s ease, backdrop-filter 0.3s ease;
+  border: none;
+  border-radius: 12px;
+}
+
+.card-bann .card-body {
+  color: white;
+}
+
+/* Taille de titre fluide : s'adapte toute seule entre 28px (mobile) et 56px (PC) */
+.card-bann .card-title {
+  font-size: clamp(1.75rem, 4vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Ajustement spécifique pour les petits écrans */
+@media (max-width: 576px) {
+  .banniere {
+    min-height: 55vh; /* Hauteur légèrement réduite sur téléphone pour rester cohérent */
+  }
+}
+
+/* Couleur des liens normaux (inactifs) */
+/* 1. Style de base des liens (texte blanc, sans fond blanc au repos) */
+.navbar .nav-link {
+  color: #ffffff !important;
+  padding: 8px 16px;
+  border-radius: 8px;
+  position: relative;
+  transition: all 0.25s ease;
+}
+
+/* 2. Suppression du fond blanc par défaut au survol + effet dynamique */
+.navbar .nav-link:not(.active):hover {
+  background-color: rgba(13, 110, 253, 0.25) !important; /* Voile bleu translucide au lieu du blanc */
+  color: #6ea8fe !important; /* Texte bleu ciel lumineux au survol */
+  transform: translateY(-2px); /* Légère élévation dynamique */
+}
+
+/* 3. Le bouton bleu fixe UNIQUEMENT sur le lien actif */
+.navbar .nav-link.active {
+  background-color: blue !important; /* Bouton bleu Bootstrap */
+  color: #ffffff !important;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(13, 110, 253, 0.4); /* Légère lueur bleue */
+}
+
+
+.section-card,.card{
+border: none;
+}
+.section-paysage {
+  background-color: #edf2f6;
+  padding: 60px 0;
+}
+
+.section-paysage h5 {
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.section-paysage p {
+  font-size: 0.95rem;
+  max-width: 300px;
+  margin: 0 auto;   /* Centre le paragraphe sous le titre */
+}
+
+footer{
+background-color:rgba(8, 18, 44, 0.9);
+}
