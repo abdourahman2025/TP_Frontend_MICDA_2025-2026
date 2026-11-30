@@ -1,11 +1,11 @@
 # TP Frontend — Master MICDA 2025-2026
 
-# Reproduction de la page d'accueil du site officiel de l'UN-CHK
-
 ## Auteur
 * **COUMBA DIALLO:**
 * **Filière :** MICDA (P9) — Université Numérique Cheikh Hamidou Kane (UN-CHK)
 * **Email institutionnel :** [coumba.diallo6@unchk.edu.sn]
+
+# TP 1 Reproduction de la page d'accueil du site officiel de l'UN-CHK
 
 ## Description du projet
 Ce projet consiste en une intégration front-end visant à reproduire fidèlement l'interface utilisateur et la structure visuelle de la page d'accueil du site officiel de l'Université Numérique Cheikh Hamidou Kane (`unchk.sn`). 
