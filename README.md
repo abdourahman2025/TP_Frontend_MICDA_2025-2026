@@ -1,40 +1,27 @@
-# Projet Frontend – Reproduction de la page UN-CHK
+# Travaux pratiques – Master MICDA
 
-## 1. Présentation du projet
+Bienvenue dans mon dépôt GitHub consacré aux travaux pratiques réalisés dans le cadre de ma formation en Master MICDA.
 
-Ce projet consiste à reproduire une page d'accueil du site de l'Université Numérique Cheikh Hamidou Kane (UN-CHK).
+## Objectif du dépôt
 
-L'objectif est de mettre en pratique les connaissances acquises en développement Frontend avec HTML et CSS.
+Ce dépôt regroupe les différents exercices et projets réalisés en développement Frontend. Il permet de suivre ma progression et de présenter les compétences acquises.
 
-## 2. Technologies utilisées
+## Organisation du dépôt
 
-- HTML5 : structure de la page.
-- CSS3 : mise en forme et design.
-- Visual Studio Code : éditeur de code.
+- **TP1** : Reproduction d'une page web de l'UN-CHK avec HTML et CSS.
+- **TP_BOOTSTRAP** : Création d'un site web de découverte du Sénégal avec HTML, CSS et Bootstrap.
 
-## 3. Fonctionnalités et éléments réalisés
+## Technologies utilisées
 
-- En-tête avec le logo de l'université.
-- Menu de navigation.
-- Barre latérale avec des images.
-- Bannière d'appel à candidatures.
-- Affichage des dates de candidature.
-- Présentation de la formation 100 % en ligne.
-- Bouton de candidature avec lien vers la plateforme d'admission.
-- Adaptation de la page aux petits écrans.
+- HTML5
+- CSS3
+- Bootstrap 5
+- Visual Studio Code
+- Git et GitHub
 
-## 4. Structure du projet
+## Auteur
 
-- index.html
-- style.css
-- images/
-
-## 5. Membres du projet
-
-- Nom et prénom : FATOU NDIAYE & OUSSENOU BA 
+- Nom : Fatou Ndiaye
 - Formation : Master MICDA
--  
+- Module : Frontend
 
-## 6. Auteur
-
-Projet réalisé dans le cadre des travaux pratiques de Frontend du Master MICDA.
