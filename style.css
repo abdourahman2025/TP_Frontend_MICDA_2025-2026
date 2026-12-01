@@ -1,0 +1,193 @@
+/* Réinitialisation de base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Bannière et Barre de navigation */
+.hero-section {
+    background: linear-gradient(rgba(10, 35, 66, 0.45), rgba(10, 35, 66, 0.45)), url('images/fond.jpg') center/cover no-repeat;
+    color: #ffffff;
+    padding-bottom: 60px;
+}
+
+.navbar {
+    background-color: rgba(13, 43, 82, 0.75);
+    padding: 15px 0;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.navbar-brand {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.navbar-toggler {
+    display: none;
+}
+
+.navbar-nav {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 0.95rem;
+    display: inline-block;
+}
+
+.nav-link.active {
+    background-color: #1976d2;
+    color: #111111;
+    font-weight: 600;
+}
+
+/* Bloc principal sur la bannière */
+.hero-box {
+    max-width: 650px;
+    margin-top: 50px;
+    padding: 35px;
+    background-color: rgba(15, 45, 80, 0.65);
+    backdrop-filter: blur(5px);
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.hero-box h1 {
+    font-size: 2.3rem;
+    margin-bottom: 12px;
+}
+
+.hero-box p {
+    font-size: 1.1rem;
+    margin-bottom: 22px;
+    color: #f0f4f8;
+}
+
+/* Boutons */
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary { background-color: #1976d2; }
+.btn-success { background-color: #2e7d32; }
+.btn-warning { background-color: #fbc02d; color: #ffffff; }
+
+/* Grille des 3 cartes */
+.py-5 {
+    padding: 50px 0;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+    gap: 24px;
+}
+
+.card {
+    padding: 16px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+.bg-card-green { background-color: #eaf6ee; }
+.bg-card-blue { background-color: #eaf2fb; }
+.bg-card-yellow { background-color: #fdf8e4; }
+
+.card-img-custom {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-title {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+    color: #111111;
+}
+
+.card-text {
+    font-size: 0.9rem;
+    color: #555555;
+    margin-bottom: 18px;
+    flex-grow: 1;
+}
+
+/* Section Avantages */
+.bg-light {
+    background-color: #f4f6f9;
+    text-align: center;
+}
+
+.bg-light h6 {
+    font-size: 1.05rem;
+    margin: 10px 0 6px 0;
+}
+
+/* Pied de page */
+.footer-custom {
+    background-color: #16325c;
+    color: #ffffff;
+    padding: 25px 0;
+    font-size: 0.9rem;
+}
+
+.footer-custom .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-custom a {
+    color: #ffffff;
+    margin-left: 15px;
+}
