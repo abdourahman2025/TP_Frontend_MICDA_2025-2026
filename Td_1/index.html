@@ -1,0 +1,307 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - UN-CHK</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+
+<header class="entete">
+    
+<div class="logo">
+    <a href="index.html" aria-label="Retour à l'accueil">
+        <img src="https://www.unchk.sn/wp-content/uploads/2020/02/Logo_UN-Horizontal.png"
+             alt="Logo UN-CHK">
+    </a>
+</div>
+
+
+    <nav class="menu" id="menuNavigation">
+        <a href="#">INSTITUTION</a>
+        <a href="#">FORMATIONS</a>
+        <a href="#">ACTUALITÉS</a>
+        <a href="#">RECHERCHE</a>
+        <a href="#">VIE ÉTUDIANTE</a>
+         <a href="#">SERVICE A LA COMMUNAUTE</a>
+          <a href="#">CONTACT</a>
+
+<div class="outils-menu">
+    <span class="texte-menu">MENU</span>
+
+    <button class="bouton-hamburger" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+    <button class="bouton-recherche" aria-label="Rechercher">
+        🔍
+    </button>
+</div>
+
+    </nav>
+</header>
+
+    <main>
+        
+<section class="banniere">
+    <div class="diaporama">
+        <img src="images/image1.jpg" alt="Bannière 1" class="slide active">
+        <img src="images/image2.png" alt="Bannière 2" class="slide">
+        <img src="images/image3.jpeg" alt="Bannière 3" class="slide">
+        <img src="images/image4.jpg" alt="Bannière 4" class="slide">
+        <img src="images/image5.png" alt="Bannière 5" class="slide">
+        <img src="images/image6.png" alt="Bannière 6" class="slide">
+        <img src="images/image7.png" alt="Bannière 7" class="slide">
+
+          <!-- Bouton pour revenir à la bannière précédente -->
+        <button class="fleche precedent" onclick="imagePrecedente()">
+            &#10094;
+        </button>
+
+        <!-- Bouton pour passer à la bannière suivante -->
+        <button class="fleche suivant" onclick="imageSuivante()">
+            &#10095;
+        </button>
+    </div>
+</section>
+
+
+
+<!-- Cartes principales -->
+<section class="cartes-principales">
+
+    <a href="#" class="carte formation">
+        <span class="icone-carte">📖</span>
+        <h2>NOS FORMATIONS</h2>
+        <span class="fleche-carte">→</span>
+    </a>
+
+    <a href="#" class="carte admission">
+        <span class="icone-carte">📂</span>
+        <h2>ADMISSION</h2>
+        <span class="fleche-carte">→</span>
+    </a>
+
+</section>
+
+
+
+
+<!-- Rubriques de présentation -->
+<section class="rubriques">
+
+    <div class="rubrique">
+        <h2>Vision</h2>
+    </div>
+
+    <div class="rubrique">
+        <h2>Valeurs</h2>
+    </div>
+
+    <div class="rubrique">
+        <h2>Axes Stratégiques</h2>
+    </div>
+
+</section>
+
+
+<!-- Section Actualités -->
+<section class="actualites">
+
+    <div class="titre-actualites">
+        <h2>ACTUALITÉS</h2>
+    </div>
+
+    <div class="contenu-actualites">
+
+        <!-- Articles -->
+        <div class="liste-articles">
+
+            <article class="article">
+                <img src="images/actualite1.png" alt="Actualité UN-CHK">
+
+                <div class="details-article">
+                    <h3>Rappel à Dieu de M. Cheikh Hamidou KANE, parrain de l'UN-CHK</h3>
+                    <p class="date">4 octobre 2026</p>
+                    <p>L'Université numérique Cheikh Hamidou Kane rend hommage à son illustre parrain.</p>
+                    <a href="#">Lire la suite →</a>
+                </div>
+            </article>
+
+            <article class="article">
+                <img src="images/actualite2.jpeg" alt="Responsable de l'UN-CHK">
+
+                <div class="details-article">
+                    <h3>Pr Samuel OUYA, nommé président de la commission « Innovations pédagogiques, Transition numérique et IA »</h3>
+                    <p class="date">2 octobre 2026</p>
+                    <p>Le professeur Samuel OUYA nommé à la présidence de la commission.</p>
+                    <a href="#">Lire la suite →</a>
+                </div>
+            </article>
+
+            <a class="plus-articles" href="#">Plus d'articles</a>
+
+        </div>
+
+        <!-- Communiqués -->
+        <aside class="communiques">
+
+            <h3>▦ COMMUNIQUÉS</h3>
+
+            <div class="communique">
+                <p>Lancement officiel du premier rapport national sur l'IA générative dans l'enseignement supérieur sénégalais.</p>
+                <span>14 octobre 2026</span>
+            </div>
+
+            <div class="communique">
+                <p>Prolongation – appel à candidatures pour une admission au Master international.</p>
+                <span>1 octobre 2026</span>
+            </div>
+
+            <div class="communique">
+                <p>Prolongation exceptionnelle des phases de recrutement pour la formation continue.</p>
+                <span>30 septembre 2026</span>
+            </div>
+
+            <div class="communique">
+                <p>Suspension temporaire de l'accès à Scholarvox International.</p>
+                <span>30 septembre 2026</span>
+            </div>
+
+            <a class="plus-communiques" href="#">Plus de communiqués</a>
+
+        </aside>
+
+    </div>
+
+</section>
+
+
+
+<!-- Section UN-CHK en chiffres -->
+<section class="chiffres">
+    <h2>UN-CHK EN CHIFFRES</h2>
+
+    <div class="cartes-chiffres">
+        <div class="carte-chiffre premiere">
+            <h3>1ère</h3>
+            <p>UNIVERSITÉ PUBLIQUE NUMÉRIQUE</p>
+            <img src="images/chiffre1.jpg" alt="Étudiant">
+        </div>
+
+        <div class="carte-chiffre licences">
+            <h3>19</h3>
+            <p>LICENCES</p>
+            <img src="images/chiffre2.jpg" alt="Étudiant">
+        </div>
+
+        <div class="carte-chiffre masters">
+            <h3>26</h3>
+            <p>MASTERS</p>
+            <img src="images/chiffre3.jpg" alt="Étudiant">
+        </div>
+    </div>
+
+    <div class="statistiques">
+        <div><h3 class="compteur" data-cible="73797">0</h3><p>ÉTUDIANTS</p></div>
+        <div><h3 class="compteur" data-cible="425">0</h3><p>PATS</p></div>
+        <div><h3 class="compteur" data-cible="536">0</h3><p>ENSEIGNANTS ASSOCIÉS</p></div>
+        <div><h3 class="compteur" data-cible="638">0</h3><p>TUTEURS</p></div>
+    </div>
+
+    <a href="#" class="plus-chiffres">Plus de chiffres</a>
+</section>
+
+
+
+<!-- Section Vie estudiantine -->
+<section class="vie-estudiantine">
+
+    <div class="bloc-vie">
+        <h2>Vie<br>estudiantine</h2>
+        <a href="#">En savoir plus</a>
+    </div>
+
+    <div class="bloc-central">
+        <div class="bloc-coupe">
+            <a href="#">Coupe du Recteur →</a>
+        </div>
+
+        <div class="bloc-communaute">
+            <h2>Nos étudiants créent une communauté dynamique et inclusive</h2>
+        </div>
+    </div>
+
+    <div class="image-etudiants">
+        <img src="images/etudiants-sport.jpg" alt="Étudiants de l'UN-CHK">
+    </div>
+
+</section>
+
+    </main>
+
+  
+<!-- Pied de page -->
+<footer class="pied-page">
+
+    <div class="footer-contenu">
+        <div class="footer-colonne">
+            <h4>À PROPOS DE L'UN-CHK</h4>
+            <a href="#">Présentation</a>
+            <a href="#">Gouvernance</a>
+            <a href="#">Organigramme</a>
+            <a href="#">Directions et Pôles</a>
+        </div>
+
+        <div class="footer-colonne">
+            <h4>NOS FORMATIONS</h4>
+            <a href="#">Formation initiale</a>
+            <a href="#">Formation continue</a>
+        </div>
+
+        <div class="footer-colonne">
+            <h4>LIENS UTILES</h4>
+            <a href="#">MESRI</a>
+            <a href="#">ANSTS</a>
+            <a href="#">CAMES</a>
+            <a href="#">ANAQ-Sup</a>
+            <a href="#">AUF</a>
+        </div>
+
+        <div class="footer-colonne footer-contact">
+            <h4>CONTACT</h4>
+            <p>Cité du savoir – Diamniadio, Castors,<br>
+            avenue Bourguiba, rue n°13</p>
+            <p>+221 30 108 41 53 – contact@unchk.edu.sn</p>
+        </div>
+    </div>
+
+    <div class="footer-reseaux">
+        <div class="icones-reseaux">
+            <a href="https://www.facebook.com/unchksn/" target="_blank">f</a>
+            <a href="https://twitter.com/unchk_sn" target="_blank">X</a>
+            <a href="https://www.linkedin.com/school/universit%C3%A9-num%C3%A9rique-cheikh-hamidou-kane-un-chk/" target="_blank">in</a>
+            <a href="https://www.instagram.com/unchk_sn/" target="_blank">◎</a>
+            <a href="https://www.youtube.com/@unchk_sn" target="_blank">▶</a>
+        </div>
+
+        <p class="slogan">Foo Nekk Foofu La !</p>
+    </div>
+
+    <div class="footer-bas">
+        <p>Copyright © 2025 UN-CHK. Tous les droits sont réservés.</p>
+        <button class="retour-haut" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">⌃</button>
+    </div>
+
+</footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

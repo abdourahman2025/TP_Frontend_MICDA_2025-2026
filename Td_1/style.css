@@ -1,0 +1,805 @@
+
+.entete {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 102px;
+    padding: 0;
+    background-color: white;
+    gap: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* Logo */
+.logo img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+/* Menu de navigation */
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: nowrap;
+    gap: 20px;
+}
+
+/* Liens du menu */
+.menu a {
+    text-decoration: none;
+    color: #111;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Page active : Accueil */
+.menu a:first-child {
+    background-color: #087DB4;
+    color: white;
+    padding: 40px 12px;
+}
+
+/* Survol des liens */
+.menu a:hover {
+    color: #15983A;
+}
+
+
+
+
+
+/* Zone des boutons à droite */
+.outils-menu {
+    display: flex;
+    align-items: stretch;
+    align-self: stretch;
+    margin-left: auto;
+    flex-shrink: 0;
+    background-color: white;
+}
+
+
+.texte-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 32px;
+    background-color: #F2F2F2;
+    color: #111;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+
+.bouton-hamburger {
+    width: 70px;
+    min-height: 102px;
+    border: none;
+    background-color: #F2F2F2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+
+.bouton-hamburger span {
+    display: none;
+}
+
+.bouton-hamburger::before {
+    content: "☰";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #087DB4;
+    color: white;
+    font-size: 19px;
+}
+
+/* Zone de recherche : fond bleu */
+.bouton-recherche {
+    position: relative;
+    width: 58px;
+    min-height: 102px;
+    border: none;
+    background-color: #087DB4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 0;
+}
+
+/* Cercle jaune */
+.bouton-recherche::before {
+    content: "";
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background-color: #FFC000;
+    display: block;
+}
+
+/* Loupe blanche */
+.bouton-recherche::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    border: 2px solid white;
+    border-radius: 50%;
+    top: 42px;
+    left: 21px;
+    box-sizing: content-box;
+    background: transparent;
+    box-shadow: 6px 6px 0 -5px white;
+}
+
+
+
+
+/* Masquer le menu de navigation */
+.menu-cache {
+    display: none;
+}
+
+
+/* =========================
+   BANNIÈRE PRINCIPALE
+========================= */
+
+.banniere {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Conteneur des 7 images */
+.diaporama {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+/* Images du diaporama */
+.slide {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 1s ease-in-out;
+}
+
+/* Image actuellement visible */
+.slide.active {
+    opacity: 1;
+}
+
+
+/* =========================
+   FLÈCHES DU DIAPORAMA
+========================= */
+
+.fleche {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 15px;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+/* Flèche à gauche */
+.precedent {
+    left: 15px;
+}
+
+/* Flèche à droite */
+.suivant {
+    right: 15px;
+}
+
+/* Effet au passage de la souris */
+.fleche:hover {
+    background-color: #15983A;
+}
+
+
+
+
+.logo {
+    flex-shrink: 0;
+}
+
+.logo a {
+    display: inline-block;
+    line-height: 0;
+}
+
+.logo img {
+    display: block;
+    width: 200px;
+    height: auto;
+}
+
+
+
+
+
+/* =========================
+   CARTES PRINCIPALES
+========================= */
+
+
+
+.cartes-principales {
+    display: flex;
+    width: 90%;
+    max-width: 1200px;
+    min-height: 280px;
+    margin: 30px auto 0;
+}
+
+
+
+/* Style commun aux deux cartes */
+.carte {
+    width: 50%;
+    padding: 40px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    text-decoration: none;
+    position: relative;
+}
+
+/* Carte Nos formations */
+.formation {
+    background-color: #F7941D;
+    color: #222222;
+}
+
+/* Carte Admission */
+.admission {
+    background-color: #087DB4;
+    color: white;
+}
+
+/* Icônes */
+.icone-carte {
+    font-size: 35px;
+}
+
+/* Titres */
+.carte h2 {
+    font-size: 26px;
+    font-weight: bold;
+    margin: 0;
+}
+
+/* Flèches */
+.fleche-carte {
+    font-size: 30px;
+    align-self: flex-end;
+}
+
+/* Effet au survol */
+.carte:hover {
+    opacity: 0.9;
+}
+
+
+
+
+
+/* =========================
+   RUBRIQUES DE PRÉSENTATION
+========================= */
+
+.rubriques {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    width: 100%;
+    min-height: 128px;
+    padding: 48px 5%;
+    box-sizing: border-box;
+    background-color: #FAFAFA;
+}
+
+/* Chaque rubrique */
+.rubrique {
+    flex: 1;
+    text-align: center;
+}
+
+/* Titres des rubriques */
+.rubrique h2 {
+    margin: 0;
+    color: #222222;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+
+
+
+/* =========================
+   SECTION ACTUALITÉS
+========================= */
+
+
+
+.titre-actualites {
+    background-color: #EEEEEE;
+    text-align: center;
+    padding: 12px;
+}
+
+.titre-actualites h2 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: bold;
+    color: #111111;
+}
+
+
+.contenu-actualites {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 15px 20px;
+    box-sizing: border-box;
+}
+
+/* Colonne des articles */
+.liste-articles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    width: 75%;
+}
+
+/* Images des articles */
+
+.article img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* Textes des articles */
+.details-article {
+    padding: 15px;
+}
+
+.details-article h3 {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0 0 10px;
+    color: #111111;
+}
+
+.details-article p {
+    font-size: 12px;
+    line-height: 1.7;
+    color: #333333;
+}
+
+/* Colonne des communiqués */
+.communiques {
+    width: 25%;
+    min-width: 0;
+}
+
+
+
+/* Lien Lire la suite en noir foncé */
+.details-article a {
+    color: #111111;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+.plus-articles,
+.plus-communiques {
+    color: #F7941D;
+    text-decoration: underline;
+}
+
+/* Couleur au survol */
+.plus-articles:hover,
+.plus-communiques:hover {
+    color: #D97706;
+}
+
+
+
+
+.details-article a {
+    font-size: 13px;
+}
+
+
+.plus-articles,
+.plus-communiques {
+    font-size: 13px;
+}
+
+
+
+
+
+/* =========================
+   UN-CHK EN CHIFFRES
+========================= */
+
+.chiffres {
+    width: 100%;
+    background-color: #FAFAFA;
+    padding-bottom: 20px;
+}
+
+.chiffres > h2 {
+    background-color: #EEEEEE;
+    color: #222222;
+    text-align: center;
+    font-size: 30px;
+    margin: 0 0 0;
+    padding: 22px 10px;
+}
+
+/* Les trois grandes cartes */
+.cartes-chiffres {
+    display: flex;
+    gap: 0;
+    margin: 0 20px;
+}
+
+.carte-chiffre {
+    width: 33.333%;
+    height: 420px;
+    position: relative;
+    overflow: hidden;
+    padding: 65px 40px 0;
+    box-sizing: border-box;
+}
+
+.premiere {
+    background: linear-gradient(to bottom, #15983A 0 21%, #39358E 21% 100%);
+}
+
+.licences {
+    background: linear-gradient(to bottom, #FFC53A 0 16%, #FFC000 16% 100%);
+}
+
+.masters {
+    background-color: #CDD5FF;
+}
+
+.carte-chiffre h3 {
+    position: relative;
+    z-index: 2;
+    font-size: 58px;
+    line-height: 1;
+    margin: 0;
+    color: #111111;
+    font-weight: 800;
+}
+
+.carte-chiffre p {
+    position: relative;
+    z-index: 2;
+    font-size: 10px;
+    font-weight: bold;
+    margin-top: 8px;
+    color: #111111;
+}
+
+/* Photos des étudiants */
+
+.carte-chiffre img {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 115%;
+    height: 85%;
+    object-fit: contain;
+    object-position: bottom center;
+    max-width: none;
+}
+
+
+/* Statistiques en bas */
+.statistiques {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    text-align: left;
+    gap: 15px;
+    padding: 20px 5%;
+}
+
+.statistiques > div {
+    flex: 1;
+}
+
+.statistiques h3 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #222222;
+    margin: 0;
+}
+
+.statistiques p {
+    font-size: 10px;
+    font-weight: bold;
+    margin-top: 12px;
+    color: #111111;
+}
+
+/* Lien Plus de chiffres */
+.plus-chiffres {
+    display: block;
+    text-align: center;
+    color: #F7941D;
+    font-size: 13px;
+    margin: 0 auto;
+    text-decoration: underline;
+}
+
+
+
+
+
+
+
+/* =========================
+   VIE ESTUDIANTINE
+========================= */
+
+.vie-estudiantine {
+    display: grid;
+    grid-template-columns: 37% 37% 26%;
+    width: 100%;
+    min-height: 465px;
+    overflow: hidden;
+}
+
+/* Bloc vert à gauche */
+.bloc-vie {
+    position: relative;
+    background-color: #15983A;
+    background-image: url("images/etudiant-vie.png");
+    background-repeat: no-repeat;
+    background-position: right bottom;
+    background-size: auto 105%;
+    color: white;
+    padding: 60px 30px 30px 20%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.bloc-vie::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background-color: rgba(0, 100, 40, 0.35);
+    right: -130px;
+    top: 70px;
+}
+
+.bloc-vie h2 {
+    position: relative;
+    font-size: 36px;
+    line-height: 1.2;
+    margin: 0;
+    color: white;
+}
+
+.bloc-vie a {
+    position: absolute;
+    left: 20%;
+    top: 73%;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Deux blocs centraux */
+.bloc-central {
+    display: grid;
+    grid-template-rows: 48% 52%;
+}
+
+/* Bloc Coupe du Recteur */
+.bloc-coupe {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #CDD5FF;
+}
+
+.bloc-coupe a {
+    color: #111;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* Bloc communauté */
+.bloc-communaute {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 20%;
+    box-sizing: border-box;
+    background-color: #FFC53A;
+}
+
+.bloc-communaute h2 {
+    color: #222;
+    font-size: 27px;
+    line-height: 1.25;
+    margin: 0;
+}
+
+/* Photo à droite */
+.image-etudiants {
+    min-width: 0;
+    overflow: hidden;
+}
+
+.image-etudiants img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 465px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+
+
+
+/* Pied de page */
+.pied-page {
+    width: 100%;
+    font-family: Arial, sans-serif;
+    color: #111;
+}
+
+.footer-contenu {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1.8fr;
+    gap: 35px;
+    padding: 60px 20% 0;
+    background-color: #F7F7F7;
+    box-sizing: border-box;
+    min-height: 213px;
+}
+
+.footer-colonne h4 {
+    color: #007DB5;
+    font-size: 11px;
+    margin: 0 0 20px;
+    font-weight: bold;
+}
+
+.footer-colonne a {
+    display: block;
+    text-decoration: none;
+    color: #111;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer-colonne p {
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1.7;
+    margin: 0 0 18px;
+}
+
+.footer-reseaux {
+    min-height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 110px;
+    background-color: white;
+}
+
+.icones-reseaux {
+    display: flex;
+    gap: 15px;
+}
+
+.icones-reseaux a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background-color: #0081B9;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.slogan {
+    color: #007DB5;
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 14px;
+    animation: bougerSlogan 2s ease-in-out infinite alternate;
+}
+
+@keyframes bougerSlogan {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-5px);
+    }
+}
+
+.footer-bas {
+    position: relative;
+    min-height: 63px;
+    display: flex;
+    align-items: center;
+    padding: 0 20%;
+    background-color: #087DB1;
+    color: white;
+    box-sizing: border-box;
+}
+
+.footer-bas p {
+    font-size: 12px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.retour-haut {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: black;
+    font-size: 30px;
+    cursor: pointer;
+}
