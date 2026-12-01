@@ -51,3 +51,9 @@ Ouvrir le fichier `index.html` dans un navigateur web ou via un serveur local (`
   ## ©️ Auteur & Licence
 
 © 2026 Découverte du Sénégal. Tous droits réservés.
+
+## Membres du groupe
+- Fatou Mbaye
+
+## Encadrant
+- Dr Abdourahmane BALDÉ
