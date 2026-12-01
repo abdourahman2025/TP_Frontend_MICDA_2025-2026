@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Découverte du Sénégal</title>
+    <link href="https://jsdelivr.net" rel="stylesheet">
+    <link rel="stylesheet" href="https://jsdelivr.net">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section text-white pb-4">
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-custom py-3">
+            <div class="container">
+                <a class="navbar-brand fw-bold fs-4" href="index.html">
+                    <i class="bi bi-geo-alt-fill text-danger"></i> Sénégal
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav gap-2 mt-2 mt-lg-0">
+                        <li class="nav-item"><a class="nav-link text-white px-3" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link text-white px-3" href="decouvrir.html">Découvrir</a></li>
+                        <li class="nav-item"><a class="nav-link text-white px-3" href="lieux.html">Lieux touristiques</a></li>
+                        <li class="nav-item"><a class="nav-link text-white px-3" href="galerie.html">Galerie</a></li>
+                        <li class="nav-item"><a class="nav-link active bg-primary text-dark fw-semibold rounded px-3" href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container my-4">
+            <div class="hero-box p-4 rounded-3">
+                <h1 class="fw-bold mb-2">Contactez-nous</h1>
+                <p class="mb-0">Une question pour préparer votre voyage ? Écrivez-nous.</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                
+                <div class="col-md-7">
+                    <div class="card border-0 shadow-sm p-4 rounded-3">
+                        <h4 class="fw-bold mb-4">Envoyer un message</h4>
+                        <form id="contactForm">
+                            <div class="mb-3">
+                                <label for="nom" class="form-label small fw-semibold">Nom complet</label>
+                                <input type="text" class="form-control" id="nom" placeholder="Ex: Moussa Diop" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="email" class="form-label small fw-semibold">Adresse e-mail</label>
+                                <input type="email" class="form-control" id="email" placeholder="nom@exemple.com" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="destination" class="form-label small fw-semibold">Destination qui vous intéresse</label>
+                                <select class="form-select" id="destination">
+                                    <option value="general">Renseignement général</option>
+                                    <option value="dakar">Dakar & Gorée</option>
+                                    <option value="lac-rose">Le Lac Rose</option>
+                                    <option value="casamance">La Casamance</option>
+                                </select>
+                            </div>
+                            <div class="mb-4">
+                                <label for="message" class="form-label small fw-semibold">Votre message</label>
+                                <textarea class="form-control" id="message" rows="4" placeholder="Écrivez votre message ici..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary px-4 py-2 fw-semibold">Envoyer le message</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-md-5">
+                    <div class="bg-card-blue p-4 rounded-3 shadow-sm h-100">
+                        <h4 class="fw-bold mb-4">Informations pratiques</h4>
+                        <ul class="list-unstyled d-flex flex-column gap-3 text-muted">
+                            <li>
+                                <i class="bi bi-geo-alt-fill text-primary me-2"></i>
+                                <strong>Adresse :</strong> Place de l'Indépendance, Dakar, Sénégal
+                            </li>
+                            <li>
+                                <i class="bi bi-telephone-fill text-success me-2"></i>
+                                <strong>Téléphone :</strong> +221 33 800 00 00
+                            </li>
+                            <li>
+                                <i class="bi bi-envelope-fill text-danger me-2"></i>
+                                <strong>E-mail :</strong> contact@decouverte-senegal.sn
+                            </li>
+                            <li>
+                                <i class="bi bi-clock-fill text-warning me-2"></i>
+                                <strong>Horaires :</strong> Lundi - Vendredi, 08h00 à 18h00
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-custom text-white py-4">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+            <p class="mb-0 small">© 2026 Découverte du Sénégal. Tous droits réservés.</p>
+            <div class="d-flex gap-3 small">
+                <a href="#" class="text-white">Facebook</a>
+                <a href="#" class="text-white">Instagram</a>
+                <a href="#" class="text-white">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://jsdelivr.net"></script>
+    <script src="script.js"></script>
+</body>
+</html>
