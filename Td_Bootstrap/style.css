@@ -1,0 +1,154 @@
+
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #243b53;
+}
+
+/* NAVBAR */
+.navbar-senegal {
+    background-color: #193951;
+    min-height: 72px;
+}
+
+.navbar-brand {
+    font-size: 30px;
+}
+
+.navbar-nav .nav-link {
+    color: white;
+    padding: 12px 18px;
+    margin-left: 5px;
+    border-radius: 7px;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    background-color: #087df1;
+    color: white;
+}
+
+/* BANNIERE */
+.hero {
+    background:
+        linear-gradient(rgba(10, 40, 65, 0.25),
+                        rgba(10, 40, 65, 0.25)),
+        url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 323px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    background: rgba(13, 48, 76, 0.88);
+    color: white;
+    padding: 28px;
+    border-radius: 10px;
+    max-width: 750px;
+}
+
+.hero-content h1 {
+    font-size: 52px;
+    font-weight: bold;
+}
+
+.hero-content p {
+    font-size: 20px;
+}
+
+/* CARTES */
+.cartes-section {
+    padding: 16px 13px;
+}
+
+.card {
+    border: none;
+    border-radius: 7px;
+    padding: 17px;
+}
+
+.card img {
+    height: 215px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.card-title {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.card-dakar {
+    background-color: #e3f6ed;
+}
+
+.card-lac {
+    background-color: #e0efff;
+}
+
+.card-casamance {
+    background-color: #fff5d7;
+}
+
+/* ATOUTS */
+.avantages {
+    background-color: #edf2f7;
+    padding: 40px 0;
+}
+
+.avantage {
+    padding: 15px;
+}
+
+.icone {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.avantage h4 {
+    font-weight: bold;
+    font-size: 22px;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #193951;
+    color: white;
+    padding: 25px 0;
+}
+
+.reseaux a {
+    color: white;
+    text-decoration: underline;
+    margin: 0 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .hero-content {
+        margin: 15px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .reseaux {
+        margin-top: 15px;
+    }
+
+}
