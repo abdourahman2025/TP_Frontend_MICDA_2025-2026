@@ -1,0 +1,47 @@
+/* =========================================
+   2. TYPOGRAPHIE
+   ========================================= */
+h1,
+h2,
+h3,
+.navbar-brand {
+  font-family: "Montserrat", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+/* Personnalisation légère en complément de Bootstrap */
+.navbar-custom {
+  background-color: #154360; /* Bleu nuit profond */
+}
+
+.hero-section {
+  background: url("../img/banner-senegal.jpg") center/cover no-repeat;
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-overlay {
+  background-color: rgba(21, 67, 96, 0.72); /* Fond semi-transparent */
+  backdrop-filter: blur(2px);
+}
+
+/* Fonds pastel personnalisés pour les cartes */
+.bg-card-dakar {
+  background-color: #eafaf1;
+}
+.bg-card-lacrose {
+  background-color: #ebf5fb;
+}
+.bg-card-casamance {
+  background-color: #fef9e7;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover; /* Évite de déformer les images */
+}
+
+.footer-custom {
+  background-color: #154360;
+}
