@@ -1,12 +1,40 @@
-# TP Frontend — Master MICDA 2025-2026
+# Projet Frontend – Reproduction de la page UN-CHK
 
-Ce repository est destiné au dépôt des projets de TP Frontend des étudiants du Master MICDA.
+## 1. Présentation du projet
 
-## Consignes
+Ce projet consiste à reproduire une page d'accueil du site de l'Université Numérique Cheikh Hamidou Kane (UN-CHK).
 
-- Chaque étudiant ou groupe doit créer sa propre branche.
-- Déposer les fichiers sources du projet.
-- Ajouter un README.md décrivant le projet et ses membres.
-- Créer une Pull Request vers la branche main pour soumettre le travail.
+L'objectif est de mettre en pratique les connaissances acquises en développement Frontend avec HTML et CSS.
 
-Enseignant : Dr Abdourahmane BALDÉ
+## 2. Technologies utilisées
+
+- HTML5 : structure de la page.
+- CSS3 : mise en forme et design.
+- Visual Studio Code : éditeur de code.
+
+## 3. Fonctionnalités et éléments réalisés
+
+- En-tête avec le logo de l'université.
+- Menu de navigation.
+- Barre latérale avec des images.
+- Bannière d'appel à candidatures.
+- Affichage des dates de candidature.
+- Présentation de la formation 100 % en ligne.
+- Bouton de candidature avec lien vers la plateforme d'admission.
+- Adaptation de la page aux petits écrans.
+
+## 4. Structure du projet
+
+- index.html
+- style.css
+- images/
+
+## 5. Membres du projet
+
+- Nom et prénom : FATOU NDIAYE & OUSSENOU BA 
+- Formation : Master MICDA
+-  
+
+## 6. Auteur
+
+Projet réalisé dans le cadre des travaux pratiques de Frontend du Master MICDA.
