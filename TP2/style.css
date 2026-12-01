@@ -1,544 +1,89 @@
-
-/* ================= STYLE GENERAL ================= */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
+ 
+/* Style général */
 body {
-    font-family: 'Nunito', sans-serif;
-    background-color: white;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #203b52;
 }
 
 
-/* ================= EN-TETE ================= */
-
-header {
-    height: 115px;
-    background-color: white;
-
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-
-    padding-left: 5%;
+/* Barre de navigation */
+.navbar {
+    background-color: #193850;
 }
 
-/* Logo officiel */
-.logo {
-    width: 185px;
-}
-
-.logo img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-
-
-/* Menu de navigation */
-nav {
-    display: flex;
-    align-items: center;
-    height: 100%;
-    gap: 20px;
-}
-
-nav a {
-    text-decoration: none;
-    color: #222;
-
-    font-size: 11px;
-    font-weight: 800;
-    white-space: nowrap;
-}
-
-nav a span {
-    margin-left: 3px;
-}
-
-/* Accueil sélectionné */
-nav .accueil {
-    background-color: #087ba9;
+.nav-link {
     color: white;
-
-    height: 100%;
-    display: flex;
-    align-items: center;
-
-    padding: 0 15px;
+    margin-left: 15px;
 }
 
 
-/* Partie droite du menu */
-.menu-droite {
-    height: 100%;
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    padding-left: 20px;
-}
-
-/* Texte MENU */
-.menu-texte {
-    font-weight: 900;
-    font-size: 14px;
-}
-
-/* Cercle bleu du menu */
-.icone-menu {
-    width: 34px;
-    height: 34px;
-    background-color: #087ba9;
-    border-radius: 50%;
-
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 4px;
-}
-
-/* Les trois petits traits */
-.icone-menu span {
-    width: 15px;
-    height: 2px;
-    background-color: white;
-}
-
-/* Barre bleue de recherche */
-.recherche {
-    width: 48px;
-    height: 100%;
-    background-color: #087ba9;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    margin-left: 8px;
-}
-
-/* Cercle jaune de recherche */
-.loupe {
-    width: 34px;
-    height: 34px;
-    border-radius: 50%;
-    background-color: #f4b400;
-    position: relative;
-}
-
-/* Dessiner la loupe */
-.loupe::before {
-    content: "";
-    position: absolute;
-
-    width: 11px;
-    height: 11px;
-    border: 2px solid white;
-    border-radius: 50%;
-
-    top: 8px;
-    left: 8px;
-}
-
-.loupe::after {
-    content: "";
-    position: absolute;
-
-    width: 8px;
-    height: 2px;
-    background-color: white;
-
-    transform: rotate(45deg);
-    top: 22px;
-    left: 20px;
+/* Section accueil */
+.accueil {
+    background-image: url("images/paysage.jpeg");
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    min-height: 320px;
 }
 
 
-/* ================= CONTACT ================= */
-
-.contact {
-    margin-left: 20.5%;
-    height: 30px;
-    font-size: 12px;
-    font-weight: bold;
+/* Texte de la section accueil */
+.texte-accueil {
+    background-color: rgba(0, 35, 60, 0.8);
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
 }
 
 
-/* ================= CONTENU PRINCIPAL ================= */
-
-main {
-    display: flex;
-    margin: 0 10px;
-    min-height: 440px;
-}
-
-
-/* Images verticales à gauche */
-.images-gauche {
-    width: 90px;
-    flex-shrink: 0;
-
-    display: flex;
-    flex-direction: column;
-}
-
-.images-gauche img {
-    width: 100%;
-    height: 110px;
+/* Images des cartes */
+.card img {
+    height: 210px;
     object-fit: cover;
 }
 
-/* Petit carré beige sous les images */
-.bloc-beige {
-    width: 100%;
-    height: 60px;
-    background-color: #c97b27;
-}
-/* ================= GRANDE BANNIERE ================= */
-
-.banniere {
-    flex: 1;
-    min-height: 440px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    padding: 35px 20px 20px 9%;
-
-    /* Photo de fond */
-    background-image:
-        linear-gradient(
-            to right,
-            rgba(255,255,255,0.92),
-            rgba(255,255,255,0.55)
-        ),
-        url("images/images.jpeg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}
-
-/* Petit logo placé en haut à droite de la bannière */
-.banniere {
-    position: relative;
-}
-
-/* Position du logo */
-.logo-banniere {
-    position: absolute;
-    top: -30px;
-    right: -400px;
-
-    width: 85px;
-    z-index: 3;
-}
-
-/* Taille de l'image du logo */
-.logo-banniere img {
-    width: 100%;
-    height: auto;
-    display: block;
-}
-/* ================= PARTIE GAUCHE ================= */
-
-.partie-gauche {
-    width: 60%;
-    position: relative;
-    z-index: 1;
-}
-
-/* Grand titre orange */
-.partie-gauche h1 {
-    color: #c97b27;
-    font-family: 'Montserrat', sans-serif;
-
-    font-size: 43px;
-    font-weight: 800;
-
-    margin-bottom: 0;
-}
-
-/* Sous-titre */
-.partie-gauche h2 {
-    color: #173d4b;
-    font-size: 22px;
-    font-weight: 900;
-
-    text-align: center;
-    margin-bottom: 30px;
+.card {
+    border: none;
 }
 
 
-/* Première bande rouge */
-.date-rouge {
-    background-color: #bd1529;
+/* Couleur des cartes */
+.carte-verte {
+    background-color: #e2f7ed;
+}
+
+.carte-bleue {
+    background-color: #dfedfc;
+}
+
+.carte-jaune {
+    background-color: #fff5d9;
+}
+
+
+/* Section présentation */
+.presentation {
+    background-color: #edf2f6;
+}
+
+
+/* Pied de page */
+.pied-page {
+    background-color: #193850;
     color: white;
-
-    border-radius: 20px;
-
-    width: 90%;
-    min-height: 62px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 15px;
-
-    font-size: 27px;
-    font-weight: 900;
-    font-style: italic;
-
-    margin: 0 auto 4px;
-}
-
-/* Icône calendrier */
-.calendrier {
-    font-size: 35px;
-    font-style: normal;
 }
 
 
-/* Deuxième bande bleue */
-.date-bleue {
-    background-color: #193f51;
-    color: white;
+/* Adaptation aux petits écrans */
+@media (max-width: 768px) {
 
-    border-radius: 20px;
-
-    width: 90%;
-    min-height: 55px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    font-size: 28px;
-    font-weight: 900;
-    font-style: italic;
-
-    margin: 0 auto 15px;
-}
-
-
-/* Informations des phases */
-.phases {
-    text-align: center;
-    color: #173d4b;
-
-    font-size: 20px;
-    line-height: 1.4;
-}
-
-
-/* ================= PARTIE DROITE ================= */
-
-.partie-droite {
-    width: 40%;
-    position: relative;
-    z-index: 1;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-
-    margin-top: 60px;
-}
-
-/* Texte FORMATION */
-.titre-formation {
-    color: #173d4b;
-
-    font-size: 38px;
-    font-weight: 400;
-    font-style: italic;
-
-    position: relative;
-    z-index: 2;
-
-    margin-bottom: -12px;
-}
-
-
-/* Bloc du pourcentage */
-.ligne-pourcentage {
-    display: flex;
-    align-items: center;
-
-    width: 100%;
-    position: relative;
-    z-index: 1;
-}
-
-/* Fond orange 100 % */
-.bloc-orange {
-    background-color: #df871b;
-    color: white;
-
-    font-size: 48px;
-    font-weight: 900;
-
-    padding: 0 20px;
-    height: 65px;
-
-    display: flex;
-    align-items: center;
-}
-
-/* Fond bleu en ligne */
-.bloc-enligne {
-    background-color: #193f51;
-    color: white;
-
-    font-size: 25px;
-    font-style: italic;
-
-    padding: 10px;
-    height: 48px;
-
-    display: flex;
-    align-items: center;
-
-    margin-left: -2px;
-    margin-top: 15px;
-}
-
-
-/* Bande verte */
-.accessible {
-    width: 100%;
-    background-color: #078b43;
-    color: white;
-
-    font-size: 22px;
-    padding: 8px;
-
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    margin-top: 12px;
-}
-
-/* Flèche jaune */
-.accessible span {
-    color: #ffd22e;
-    font-size: 32px;
-    font-weight: bold;
-}
-
-
-/* ================= BOUTON POSTULER ================= */
-
-.zone-bouton {
-    width: 85%;
-    margin-top: 15px;
-    text-align: center;
-}
-
-/* Fond bleu du bouton */
-.bouton-postuler {
-    background-color: #087ba9;
-    color: white;
-
-    width: 100%;
-    min-height: 52px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-
-    font-size: 27px;
-    font-weight: 900;
-}
-
-/* Petite main */
-.bouton-postuler .main {
-    font-size: 30px;
-}
-
-/* Lien placé en dehors du bouton */
-.zone-bouton a {
-    display: inline-block;
-
-    color: #193f51;
-    text-decoration: none;
-
-    font-size: 16px;
-    font-weight: 900;
-
-    margin-top: 5px;
-}
-
-
-/* ================= RESPONSIVE ================= */
-
-@media screen and (max-width: 1000px) {
-
-    header {
-        height: auto;
-        padding: 15px;
-        flex-wrap: wrap;
+    .accueil {
+        padding: 25px;
     }
 
-    nav {
-        flex-wrap: wrap;
-        padding: 15px 0;
-    }
-
-    .menu-droite {
-        height: 55px;
-    }
-
-    .recherche {
-        height: 55px;
-    }
-
-    main {
-        flex-direction: column;
-    }
-
-    .images-gauche {
-        display: none;
-    }
-
-    .banniere {
-        flex-direction: column;
-        padding: 30px 15px;
-        gap: 30px;
-    }
-
-    .partie-gauche,
-    .partie-droite {
-        width: 100%;
-    }
-
-    .partie-droite {
-        margin-top: 0;
-    }
-
-    .partie-gauche h1 {
+    .texte-accueil h1 {
         font-size: 30px;
-        text-align: center;
     }
 
-    .partie-gauche h2 {
-        font-size: 17px;
-    }
-
-    .date-rouge,
-    .date-bleue {
-        width: 100%;
-        font-size: 20px;
-    }
-
-    .phases {
-        font-size: 16px;
-    }
 }
