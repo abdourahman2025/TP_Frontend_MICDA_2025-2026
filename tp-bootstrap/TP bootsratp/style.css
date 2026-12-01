@@ -1,0 +1,41 @@
+/* Couleurs principales */
+.bg-senegal {
+  background-color: #1b3550;
+}
+
+/* Barre de navigation */
+.navbar .nav-link {
+  color: #fff;
+  padding: 0.6rem 1.2rem;
+  border-radius: 0.4rem;
+}
+.navbar .nav-link.active {
+  background-color: #0d6efd;
+}
+
+/* Hero */
+.hero {
+  min-height: 390px;
+  background: url("image/hero.jpg") center / cover no-repeat;
+}
+.hero-box {
+  max-width: 920px;
+  background-color: rgba(27, 53, 80, 0.75);
+  border-radius: 0.6rem;
+}
+
+/* Cartes colorées */
+.card-vert  { background-color: #e6f6ea; }
+.card-bleu  { background-color: #e0eeff; }
+.card-jaune { background-color: #fff6dc; }
+
+.card-img-top {
+  height: 260px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+/* Section des atouts */
+.bg-atouts {
+  background-color: #edf1f5;
+}
