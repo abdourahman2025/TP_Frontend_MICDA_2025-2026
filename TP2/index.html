@@ -1,214 +1,250 @@
-
+ 
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Université Numérique UN-CHK</title>
+    <title>Découverte du Sénégal</title>
 
-    <!-- Liaison avec le fichier CSS -->
+    <!-- Lien vers Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Lien vers notre fichier CSS -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- Importation des polices d'écriture -->
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
-
 </head>
 
 <body>
 
-    <!-- ================= EN-TÊTE ================= -->
+    <!-- 1. BARRE DE NAVIGATION -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid px-5">
 
-    <header>
+            <a class="navbar-brand fw-bold fs-3" href="#">
+                📍 Sénégal
+            </a>
 
-        <!-- Logo officiel -->
-        <div class="logo">
-            <img src="images/Logo_UN.png" alt="Logo UN-CHK">
-        </div>
+            <!-- Bouton pour le menu sur téléphone -->
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-        <!-- Menu de navigation -->
-        <nav>
+            <!-- Les liens du menu -->
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
 
-            <a href="#" class="accueil">ACCUEIL</a>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Accueil</a>
+                    </li>
 
-            <a href="#">INSTITUTION <span>⌄</span></a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#decouvrir">Découvrir</a>
+                    </li>
 
-            <a href="#">FORMATIONS <span>⌄</span></a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#lieux">Lieux touristiques</a>
+                    </li>
 
-            <a href="#">ACTUALITÉS</a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galerie">Galerie</a>
+                    </li>
 
-            <a href="#">RECHERCHE <span>⌄</span></a>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
 
-            <a href="#">VIE ÉTUDIANTE <span>⌄</span></a>
-
-            <a href="#">SERVICE À LA COMMUNAUTÉ <span>⌄</span></a>
-
-        </nav>
-
-        <!-- Partie droite du menu -->
-        <div class="menu-droite">
-
-            <span class="menu-texte">MENU</span>
-
-            <!-- Bouton rond du menu -->
-            <div class="icone-menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-
-            <!-- Barre de recherche -->
-            <div class="recherche">
-                <div class="loupe"></div>
+                </ul>
             </div>
 
         </div>
+    </nav>
 
-    </header>
 
+    <!-- 2. SECTION ACCUEIL -->
+    <div class="container-fluid accueil" id="decouvrir">
 
-    <!-- ================= PETIT TEXTE ================= -->
+        <div class="row">
+            <div class="col-md-7 texte-accueil">
 
-    <div class="contact">
-        CONTACT
+                <h1 class="display-4 fw-bold">
+                    Découverte du Sénégal
+                </h1>
+
+                <p class="fs-5">
+                    Un pays riche en culture, en paysages et en hospitalité.
+                </p>
+
+                <a href="#lieux" class="btn btn-primary btn-lg">
+                    Explorer maintenant
+                </a>
+
+            </div>
+        </div>
+
     </div>
 
 
-    <!-- ================= CONTENU PRINCIPAL ================= -->
+    <!-- 3. LES CARTES TOURISTIQUES -->
+    <div class="container-fluid py-3" id="lieux">
 
-    <main>
+        <div class="row">
 
-        <!-- Images verticales à gauche -->
-        <aside class="images-gauche">
+            <!-- Première carte -->
+            <div class="col-md-4 mb-3">
+                <div class="card carte-verte h-100">
 
-            <img src="images/images (2).jpeg" alt="Image université">
+                    <img src="images/dakar.jpeg" class="card-img-top"
+                        alt="Découverte de Dakar">
 
-            <img src="images/images (1).jpeg" alt="Image étudiants">
+                    <div class="card-body">
 
-            <img src="images/images (3).jpeg" alt="Image formation">
+                        <h3 class="card-title">Dakar</h3>
 
-            <!-- Petit carré beige en bas -->
-             <div class="bloc-beige"></div>
+                        <p class="card-text">
+                            La capitale du Sénégal, dynamique et moderne,
+                            offre un mélange unique de tradition et de modernité.
+                        </p>
 
-        </aside>
+                        <a href="#" class="btn btn-success">
+                            En savoir plus
+                        </a>
 
-
-        <!-- Grande bannière -->
-        <section class="banniere">
-
-            <!-- Partie gauche de la bannière -->
-            <div class="partie-gauche">
-
-                <h1>APPEL À CANDIDATURES</h1>
-                <!-- Petit logo à droite du titre -->
-                <div class="logo-banniere">
-                    <img src="images/logo UNCHK.png" alt="Logo UN-CHK">
+                    </div>
                 </div>
-
-                <h2>
-                    Recrutement d'auditeurs pour la formation continue
-                    <br>
-                    Année académique 2025/2026
-                </h2>
+            </div>
 
 
-                <!-- Première bande rouge -->
-                <div class="date-rouge">
+            <!-- Deuxième carte -->
+            <div class="col-md-4 mb-3">
+                <div class="card carte-bleue h-100">
 
-                    <span class="calendrier">▦</span>
+                    <img src="images/lac-rose.jpg" class="card-img-top"
+                        alt="Le Lac Rose">
 
-                    Prolongation jusqu'au
+                    <div class="card-body">
 
+                        <h3 class="card-title">Le Lac Rose</h3>
+
+                        <p class="card-text">
+                            Célèbre pour ses eaux aux teintes particulières,
+                            le Lac Rose est une merveille naturelle du Sénégal.
+                        </p>
+
+                        <a href="#" class="btn btn-primary">
+                            En savoir plus
+                        </a>
+
+                    </div>
                 </div>
+            </div>
 
 
-                <!-- Deuxième bande bleu foncé -->
-                <div class="date-bleue">
+            <!-- Troisième carte -->
+            <div class="col-md-4 mb-3">
+                <div class="card carte-jaune h-100">
 
-                    samedi 03 octobre à 23h59
+                    <img src="images/casamance.jpeg" class="card-img-top"
+                        alt="La Casamance">
 
+                    <div class="card-body">
+
+                        <h3 class="card-title">La Casamance</h3>
+
+                        <p class="card-text">
+                            Une région verdoyante connue pour ses paysages,
+                            ses traditions et son accueil chaleureux.
+                        </p>
+
+                        <a href="#" class="btn btn-warning">
+                            En savoir plus
+                        </a>
+
+                    </div>
                 </div>
+            </div>
+
+        </div>
+
+    </div>
 
 
-                <!-- Informations sur les phases -->
-                <div class="phases">
+    <!-- 4. SECTION PRESENTATION -->
+    <div class="container-fluid presentation py-5" id="galerie">
 
-                    <p>
-                        <strong>Phase 1 :</strong>
-                        Licence 1 et Master 1
-                    </p>
+        <div class="row text-center">
 
-                    <p>
-                        <strong>Phase 2 :</strong>
-                        Licence 2 et 3, Master 2,
-                    </p>
+            <div class="col-md-4 mb-3">
 
-                    <p>
-                        Certificats et Capacité 2 en Droit
-                    </p>
+                <h2>📷</h2>
 
-                </div>
+                <h4>Des paysages uniques</h4>
+
+                <p>
+                    Plages, lacs, forêts et savanes à couper le souffle.
+                </p>
 
             </div>
 
 
-            <!-- Partie droite de la bannière -->
-            <div class="partie-droite">
+            <div class="col-md-4 mb-3">
 
-                <!-- Titre formation -->
-                <div class="titre-formation">
-                    FORMATION
-                </div>
+                <h2>👥</h2>
 
+                <h4>Une culture riche</h4>
 
-                <!-- Bloc 100 % en ligne -->
-                <div class="ligne-pourcentage">
-
-                    <div class="bloc-orange">
-                        100%
-                    </div>
-
-                    <div class="bloc-enligne">
-                        en ligne
-                    </div>
-
-                </div>
-
-
-                <!-- Bande verte -->
-                <div class="accessible">
-
-                    Accessible où que vous soyez
-
-                    <span>❯</span>
-
-                </div>
-
-
-                <!-- Bouton de candidature -->
-                <div class="zone-bouton">
-
-                    <div class="bouton-postuler">
-
-                        <span class="main">👆</span>
-
-                        <span>Postulez ici</span>
-
-                    </div>
-
-                    <!-- Le lien est en dehors du fond bleu -->
-                    <a href="https://admission.unchk.sn">
-                        https://admission.unchk.sn
-                    </a>
-
-                </div>
+                <p>
+                    Traditions, musique, gastronomie et artisanat.
+                </p>
 
             </div>
 
-        </section>
 
-    </main>
+            <div class="col-md-4 mb-3">
+
+                <h2>🌿</h2>
+
+                <h4>Un tourisme durable</h4>
+
+                <p>
+                    Découvrir et préserver les richesses du Sénégal.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- 5. PIED DE PAGE -->
+    <footer class="container-fluid pied-page py-4" id="contact">
+
+        <div class="row text-center">
+
+            <div class="col-md-6">
+                <p class="mb-0">
+                    © 2026 Découverte du Sénégal. Tous droits réservés.
+                </p>
+            </div>
+
+            <div class="col-md-6">
+
+                <a href="#" class="text-white me-3">Facebook</a>
+
+                <a href="#" class="text-white me-3">Instagram</a>
+
+                <a href="#" class="text-white">YouTube</a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript Bootstrap pour le menu mobile -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
