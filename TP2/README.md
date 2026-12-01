@@ -1,88 +1,40 @@
-# TP2 – Découverte du Sénégal 🇸🇳
+# Projet Frontend – Reproduction de la page UN-CHK
 
 ## 1. Présentation du projet
 
-Ce projet consiste à créer une page web intitulée **Découverte du Sénégal**.
+Ce projet consiste à reproduire une page d'accueil du site de l'Université Numérique Cheikh Hamidou Kane (UN-CHK).
 
-L'objectif est de présenter les richesses touristiques, culturelles et naturelles du Sénégal à travers une interface web simple, moderne et responsive.
+L'objectif est de mettre en pratique les connaissances acquises en développement Frontend avec HTML et CSS.
 
-La page permet aux visiteurs de découvrir quelques lieux touristiques du Sénégal, notamment Dakar, le Lac Rose et la Casamance.
+## 2. Technologies utilisées
 
-## 2. Objectifs du TP
+- HTML5 : structure de la page.
+- CSS3 : mise en forme et design.
+- Visual Studio Code : éditeur de code.
 
-- Créer une page web structurée avec HTML5.
-- Utiliser Bootstrap pour organiser les éléments de la page.
-- Appliquer des styles personnalisés avec CSS3.
-- Créer une barre de navigation responsive.
-- Présenter des lieux touristiques sous forme de cartes.
-- Ajouter des images et une section de présentation.
-- Adapter la page aux petits écrans.
+## 3. Fonctionnalités et éléments réalisés
 
-## 3. Technologies utilisées
+- En-tête avec le logo de l'université.
+- Menu de navigation.
+- Barre latérale avec des images.
+- Bannière d'appel à candidatures.
+- Affichage des dates de candidature.
+- Présentation de la formation 100 % en ligne.
+- Bouton de candidature avec lien vers la plateforme d'admission.
+- Adaptation de la page aux petits écrans.
 
-- **HTML5 :** structure et contenu de la page.
-- **CSS3 :** couleurs, arrière-plans, espacements et mise en forme.
-- **Bootstrap 5.3.3 :** mise en page responsive, navigation et cartes.
-- **JavaScript Bootstrap :** fonctionnement du menu sur téléphone.
-- **Visual Studio Code :** éditeur de code utilisé.
+## 4. Structure du projet
 
-## 4. Présentation des différentes sections
+- index.html
+- style.css
+- images/
 
-### A. Barre de navigation
-Elle contient le nom Sénégal et les liens :
-- Accueil
-- Découvrir
-- Lieux touristiques
-- Galerie
-- Contact
+## 5. Membres du projet
 
-### B. Section accueil
-Elle présente le titre « Découverte du Sénégal », une courte description et un bouton « Explorer maintenant ».
-
-### C. Cartes touristiques
-Trois destinations sont présentées :
-- Dakar
-- Le Lac Rose
-- La Casamance
-
-Chaque carte contient une image, un titre, une description et un bouton.
-
-### D. Section présentation
-Elle met en avant trois aspects du Sénégal :
-- Des paysages uniques.
-- Une culture riche.
-- Un tourisme durable.
-
-### E. Pied de page
-Il contient les droits d'auteur et des liens vers les réseaux sociaux.
-
-## 5. Organisation des fichiers
-
-```text
-TP2/
-│
-├── index.html
-├── style.css
-│
-└── images/
-    ├── paysage.jpeg
-    ├── dakar.jpeg
-    ├── lac-rose.jpg
-    └── casamance.jpeg
-```
-
-## 6. Responsive Design
-
-Le projet utilise Bootstrap et une règle CSS `@media (max-width: 768px)` pour adapter certains éléments de la page aux petits écrans.
-
-## 7. Auteur(s)
-
-- Nom et prénom : FATOU NDIAYE
+- Nom et prénom : FATOU NDIAYE & OUSSENOU BA 
 - Formation : Master MICDA
-- Matière : Frontend
-- TP : TP2 – Découverte du Sénégal
- 
+-  
 
-## 8. Conclusion
+## 6. Auteur
 
-Ce TP permet de mettre en pratique les notions de HTML, CSS et Bootstrap dans la réalisation d'une page web consacrée à la découverte touristique du Sénégal.
+Projet réalisé dans le cadre des travaux pratiques de Frontend du Master MICDA.
