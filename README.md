@@ -1,3 +1,3 @@
-Daouda coulibaly Tp librairie frontend
-Reproduction de la plateforme Unchk
-technoligies utilséesA html et css
+Daouda coulibaly TD librairie frontend
+Reproduction de la plateforme Découverte du Sénégal
+technoligies utilséesA html et boostrap
