@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reproduction Accueil - UN-CHK</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Icones FontAwesome pour les réseaux sociaux et menus -->
+    <link rel="stylesheet" href="https://cloudflare.com">
+</head>
+<body>
+
+    <!-- Barre de Navigation Principal -->
+    <header>
+        <div class="navbar-container">
+            <div class="logo">
+                <img src="C:\Users\DELL\OneDrive\Bureau\Librairies et frameworks\exo LF\images\logo.jpg"  alt="logo UN-CHK">
+            </div>
+            
+            <!-- Menu de navigation -->
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#" class="active">ACCUEIL</a></li>
+                    <li class="dropdown">
+                        <a href="#">INSTITUTION <i class="fas fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#">Mot du Recteur</a></li>
+                            <li><a href="#">Présentation</a>
+        
+                        <!-- Deuxième niveau (Sous-sous-menu) -->
+                         <ul class="submenu">
+                             <li><a href="#">Dates Marquantes</a></li>
+                             <li><a href="#">Historique et parrain</a></li>
+                        </ul>
+                          </li>
+                            <li><a href="#">Gouvernance</a></li>
+                            <li><a href="#">Organigramme</a></li>
+                            <li><a href="#">L'Université en chiffres</a></li>
+                            <li><a href="#">Directions & Pôles</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">FORMATIONS <i class="fas fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#">Formation initiale</a>
+                                 <!-- Deuxième niveau (Sous-sous-menu) -->
+                         <ul class="second-level-menu">
+                             <li><a href="#">Pôle LSHE</a></li>
+                             <li><a href="#">Pôle SEJA</a></li>
+                             <li><a href="#">Pôle STN</a></li>
+                        </ul>
+                            </li>
+                            <li><a href="#">Formation continue</a></li>
+                            <li><a href="#">Modèle pédagogique</a></li>
+                            <li><a href="#">Admission</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">ACTUALITÉS</li>
+                    <li class="dropdown">
+                        <a href="#">RECHERHE <i class="fas fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#">Pôle Innovation pour le Développement (PIED)</a></li>
+                            <li><a href="#">Chercheurs</a></li>
+                            <li><a href="#">Ecole Doctorale (ED)</a></li>
+                            <li><a href="#">Ressources numériques</a></li>
+                    </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">VIE ÉTUDIANT <i class="fas fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#">Représentation estudiantine</a></li>
+                            <li><a href="#">Présentation des BENO, CRENO, FNE-UN</a></li>
+                            <li><a href="#">Vie associative</a></li>
+                            <li><a href="#">MSE-UNCHK</a></li>
+                            <li><a href="#">ASC ENO</a></li>
+                        </ul>
+                    </li>
+                    <li class="dropdown">
+                        <a href="#">SERVICE A LA COMMUNAUTÉ <i class="fas fa-chevron-down"></i></a>
+                        <ul class="submenu">
+                            <li><a href="#">S.A.C proposé par les acteurs internes</a></li>
+                            <li><a href="#">S.A.C intégré dans les curricula</a></li>
+                            <li><a href="#">S.A.C proposé par les communautés</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">CONTACT</a></li>
+                    <div class="header-actions">
+                <!-- Bouton Menu -->
+                <div class="menu-container">
+                     <span class="menu-text">MENU</span>
+                         <button class="btn-menu">
+                            <!-- Icône de lignes horizontales (SVG ou icône) -->
+                            <svg width="24" height="24" viewBox="0 0 24 24">...</svg>
+                        </button>
+                    </div>
+
+                <!-- Bouton Recherche -->
+                    <div class="search-container">
+                        <button class="btn-search">
+                            <!-- Icône Loupe -->
+                            <svg width="24" height="24" viewBox="0 0 24 24">...</svg>
+                        </button>
+                    </div>
+                </div>
+                </ul>
+            </nav>
+
+            <!-- Bouton Menu Mobile -->
+            <button class="menu-toggle" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Section Hero / Bannière -->
+    <section class="hero">
+        <div id="caroussel">
+            <div class="images">
+            <img src="C:\Users\DELL\OneDrive\Bureau\Librairies et frameworks\exo LF\images\image1.png" alt="Image 1">
+            <img src="C:\Users\DELL\OneDrive\Bureau\Librairies et frameworks\exo LF\images\image2.png" alt="Image 2">
+            <img src="C:\Users\DELL\OneDrive\Bureau\Librairies et frameworks\exo LF\images\image3.png" alt="Image 3">
+            <img src="C:\Users\DELL\OneDrive\Bureau\Librairies et frameworks\exo LF\images\image4.png" alt="Image 4">
+            <img src="C:\Users\DELL\OneDrive\Bureau\Librairies et frameworks\exo LF\images\image5.png" alt="Image 5">
+            </div>
+        </div>
+            <!-- Section des deux grands blocs principaux -->
+    </section>
+
+    <section class="container">
+        <div class="sections-container">
+        <!-- Bloc Orange (Formations) -->
+            <a href="#" class="block formations">
+                <div class="icon">🎓</div> <!-- Remplacez par votre icône/image -->
+                <div class="text">NOS FORMATIONS</div>
+                <div class="arrow">→</div>
+            </a>
+        <!-- Bloc Bleu (Admission) -->
+            <a href="#" class="block admission">
+                <div class="icon">📁</div> <!-- Remplacez par votre icône/image -->
+                <div class="text">ADMISSION</div>
+                <div class="arrow">→</div>
+            </a>
+        </div>
+        <!-- 2. NOUVELLE SECTION : Vision, Valeurs, Axes Stratégiques -->
+            <nav class="sub-menu">
+                <a href="#" class="menu-item">Vision</a>
+                <a href="#" class="menu-item">Valeurs</a>
+                <a href="#" class="menu-item">Axes Stratégiques</a>
+            </nav>
+
+        <!-- 3. Titre de la section suivante -->
+            <div class="page-title-container">
+                <h2 class="section-title">ACTUALITÉS</h2>
+            </div>
+    </section>
+    
+    <!-- Section Actualités & Communiqués -->
+        <div class="page-container">
+  
+  <!-- Zone des deux grandes actualités principales -->
+  <main class="main-news">
+    
+    <!-- Carte 1 : Cheikh Hamidou Kane -->
+    <article class="big-card card-grey">
+      <div class="img-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTP_nj4R4oU9345w4BX7bO_ZIz9yPu1M3WrbdACcmXMiA&s=10" alt="Cheikh Hamidou KANE">
+      </div>
+      <div class="text-box">
+        <h3>Rappel à Dieu de M. Cheikh Hamidou KANE, parrain de l'UN-CHK</h3>
+        <span class="date">4 octobre 2026</span>
+        <p>L'Université numérique Cheikh Hamidou Kane (UN-CHK) a appris avec une profonde affliction le rappel à Dieu de son illustre parrain, Monsieur Cheikh Hamidou</p>
+        <a href="#" class="read-more">Lire la suite <span class="arrow">→</span></a>
+      </div>
+    </article>
+
+    <!-- Carte 2 : Pr Samuel OUYA -->
+    <article class="big-card card-yellow">
+      <div class="img-box">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR29zhFT5Sr8AzJqfJidTXo2clZeFAqgzyVlkKpgvTT_Q&s=10" alt="Pr Samuel OUYA">
+      </div>
+      <div class="text-box">
+        <h3>Pr Samuel OUYA, nommé président de la commission « Innovations pédagogiques, Transition numérique et IA » de la C2R d'Afrique de l'Ouest</h3>
+        <span class="date">2 octobre 2026</span>
+        <p>Le Professeur Samuel OUYA, Recteur de l'Université numérique Cheikh Hamidou Kane (UN-CHK), a été nommé à la présidence de la Commission « Innovations</p>
+        <a href="#" class="read-more">Lire la suite <span class="arrow">→</span></a>
+      </div>
+    </article>
+    
+  </main>
+
+  <!-- Barre latérale droite (Petites actualités) -->
+  <aside class="sidebar-news">
+
+            <div class="page-title-container">
+                <h2 class="section-title">Communiqués</h2>
+            </div>
+    
+    <div class="small-card">
+      <a href="#">Lancement de la deuxième phase de distribution des kits de connexion à l'intention des étudiants de la Promotion 13</a>
+      <span class="date">16 octobre 2026</span>
+    </div>
+
+    <div class="small-card">
+      <a href="#">Lancement officiel du premier rapport national sur l'IA générative dans l'enseignement supérieur sénégalais par le groupe de recherche ALIVE</a>
+      <span class="date">14 octobre 2026</span>
+    </div>
+
+    <div class="small-card">
+      <a href="#">Prolongation - appel à candidature pour une admission au Master international « Métiers de l'Édition Scientifique » (MEDITS)</a>
+      <span class="date">1 octobre 2026</span>
+    </div>
+
+  </aside>
+
+</div>
+
+    <!-- Section Chiffres Clés -->
+    <div class="stats-container-global">
+  <h2 class="stats-main-title">UN-CHK EN CHIFFRES</h2>
+  
+  <div class="stats-grid-canvas">
+    
+    <!-- Bloc 1 : Vert en haut, Bleu avec photo en bas -->
+    <div class="stat-card split-card">
+      <div class="card-top-green">
+        <div class="stat-number">1ère</div>
+        <div class="stat-label">Université publique numérique</div>
+      </div>
+      <div class="card-bottom-purple">
+        <img src="C:\Users\DELL\OneDrive\Bureau\Librairies et frameworks\exo LF\images\etudiant.png" style="width: 70%; height: 100%; margin-top: 10%;" alt="Étudiant">
+      </div>
+    </div>
+
+    <!-- Bloc 2 : Jaune complet avec texte et photo -->
+    <div class="stat-card bg-yellow">
+      <div class="text-layer">
+        <div class="stat-number">19</div>
+        <div class="stat-label">Licences</div>
+      </div>
+      <img src="C:\Users\DELL\OneDrive\Bureau\Librairies et frameworks\exo LF\images\etudiant licences.png" style="width: 80%; height: 100%; margin-top: 10%;" alt="Étudiant Licences" >
+    </div>
+
+    <!-- Bloc 3 : Bleu avec texte, cercle décoratif et photo -->
+    <div class="stat-card bg-blue">
+      <div class="text-layer">
+        <div class="stat-number">26</div>
+        <div class="stat-label">Masters</div>
+      </div>
+      <div class="decorative-circle"></div>
+      <img src="C:\Users\DELL\OneDrive\Bureau\Librairies et frameworks\exo LF\images\etudiant masters.png" style="width:75%; height: 100%;" alt="Étudiant Masters" >
+    </div>
+        
+  </div>
+</div>
+    <div class="stats-grid-bottom">
+    
+    <!-- Colonne 1 : 73 797 Étudiants -->
+    <div class="stat-card-bottom bg-purple-dark">
+      <div class="text-area">
+        <div class="stat-number">73 797</div>
+        <div class="stat-label">ÉTUDIANTS</div>
+      </div>
+    </div>
+
+    <!-- Colonne 2 : 425 PATS -->
+    <div class="stat-card-bottom bg-yellow-dark">
+      <div class="text-area">
+        <div class="stat-number">425</div>
+        <div class="stat-label">PATS</div>
+      </div>
+    </div>
+
+    <!-- Colonne 3 : 536 Enseignants Associés -->
+    <div class="stat-card-bottom bg-blue-light">
+      <div class="text-area">
+        <div class="stat-number">536</div>
+        <div class="stat-label">ENSEIGNANTS ASSOCIÉS</div>
+      </div>
+    </div>
+
+    <!-- Colonne 4 : 638 Tuteurs -->
+    <div class="stat-card-bottom bg-blue-pattern">
+      <div class="text-area">
+        <div class="stat-number">638</div>
+        <div class="stat-label">TUTEURS</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- LIEN TOUT EN BAS -->
+  <div class="stats-footer-link">
+    <a href="#" class="plus-chiffres">Plus de chiffres</a>
+  </div>
+
+</div>
+
+        <section class="student-life-section">
+  
+  <!-- Colonne 1 : Vie estudiantine (Vert) -->
+  <div class="column-left bg-green">
+    <div class="content-left">
+      <h2>Vie estudiantine</h2>
+      <a href="#" class="btn-more">En savoir plus</a>
+    </div>
+    <!-- Image de l'étudiant en costume -->
+    <img src="etudiant_costume.png" alt="Étudiant" class="student-img-left">
+  </div>
+
+  <!-- Colonne 2 : Bloc central (Séparé en deux horizontalement) -->
+  <div class="column-center">
+    <!-- Partie haute (Bleu clair) -->
+    <a href="#" class="center-top bg-light-blue">
+      <span>Coupe du Recteur</span>
+      <span class="arrow">→</span>
+    </a>
+    <!-- Partie basse (Jaune) -->
+    <div class="center-bottom bg-yellow">
+      <p>Nos étudiants créent une communauté dynamique et inclusive</p>
+    </div>
+  </div>
+
+  <!-- Colonne 3 : Aperçu Coupe du Recteur (Image droite) -->
+  <div class="column-right">
+    <img src="coupe_recteur_match.jpg" alt="etudiant en maillot de sport">
+  </div>
+
+</section>
+
+
+    <!-- Pied de page (Footer) -->
+        <footer class="site-footer">
+  
+  <!-- ZONE SUPÉRIEURE (Tout le contenu sur fond beige) -->
+  <div class="footer-top-area">
+    
+    <!-- Grille des 4 colonnes -->
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>A PROPOS DE L'UN-CHK</h3>
+        <ul>
+          <li><a href="#">Présentation</a></li>
+          <li><a href="#">Gouvernance</a></li>
+          <li><a href="#">Organigramme</a></li>
+          <li><a href="#">Directions et Pôles</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>NOS FORMATIONS</h3>
+        <ul>
+          <li><a href="#">Formation initiale</a></li>
+          <li><a href="#">Formation continue</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>LIENS UTILES</h3>
+        <ul>
+          <li><a href="#">MESRI</a></li>
+          <li><a href="#">ANSTS</a></li>
+          <li><a href="#">CAMES</a></li>
+          <li><a href="#">ANAQ-Sup</a></li>
+          <li><a href="#">AUF</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col contact-col">
+        <h3>CONTACT</h3>
+        <p>Cité du savoir - Diamniadio, Castors, avenue Bourguiba, rue n°13</p>
+        <p class="phone">+221 30 108 41 53</p>
+        <p class="email">contact@unchk.edu.sn</p>
+      </div>
+    </div>
+
+    <!-- Barre des réseaux sociaux (Maintenant à l'intérieur du bloc beige) -->
+    <div class="footer-social-bar">
+      <div class="social-icons">
+        <a href="#" class="icon-circle">f</a>
+        <a href="#" class="icon-circle">𝕏</a>
+        <a href="#" class="icon-circle">in</a>
+        <a href="#" class="icon-circle">📷</a>
+        <a href="#" class="icon-circle">▶</a>
+      </div>
+      <div class="footer-slogan">Foo Nekk Foofu La !</div>
+    </div>
+
+  </div>
+
+  <!-- BANDEAU BLEU INFÉRIEUR (Uniquement le copyright) -->
+  <div class="footer-copyright-bar">
+    <p>Copyright © 2025 UN-CHK. Tous les droits sont réservés.</p>
+    <a href="#" class="scroll-top-btn">▲</a>
+  </div>
+
+</footer>
+</body>
+</html>

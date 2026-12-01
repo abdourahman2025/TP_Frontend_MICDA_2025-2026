@@ -1,12 +1,16 @@
-# TP Frontend — Master MICDA 2025-2026
+Titre du projet TD1
+Reproduction Page d'accueil UNCHK
 
-Ce repository est destiné au dépôt des projets de TP Frontend des étudiants du Master MICDA.
+Membre
+DIENE Mariama
 
-## Consignes
+Description
+Cette page est la page d'accueil reproduit du site UNCHK avec du HTML et CSS.
 
-- Chaque étudiant ou groupe doit créer sa propre branche.
-- Déposer les fichiers sources du projet.
-- Ajouter un README.md décrivant le projet et ses membres.
-- Créer une Pull Request vers la branche main pour soumettre le travail.
+Technologies utilisées
+- HTML5
+- CSS3
 
-Enseignant : Dr Abdourahmane BALDÉ
+Exécution du projet
+- Cloner le dépôt ou télécharger le projet.
+- Ouvrir le fichier 'index.html' dans un navigateur (ou avec Live Server dans VS Code).
