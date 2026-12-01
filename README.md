@@ -1,12 +1,14 @@
-# TP Frontend — Master MICDA 2025-2026
+# Page d'accueil UNCHK
 
-Ce repository est destiné au dépôt des projets de TP Frontend des étudiants du Master MICDA.
+Reproduction de la page d'accueil de l'Université numérique Cheikh Hamidou Kane en HTML, CSS et JavaScript.
 
-## Consignes
+## Membres
+- Mouhamed Ndiaye
 
-- Chaque étudiant ou groupe doit créer sa propre branche.
-- Déposer les fichiers sources du projet.
-- Ajouter un README.md décrivant le projet et ses membres.
-- Créer une Pull Request vers la branche main pour soumettre le travail.
+## Contenu
+- index.html : structure de la page
+- style.css : mise en forme
+- script.js : interactions
 
-Enseignant : Dr Abdourahmane BALDÉ
+## Enseignant
+Dr Abdourahmane BALDÉ
