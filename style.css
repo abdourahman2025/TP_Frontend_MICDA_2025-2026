@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    overflow-x: hidden;
+}
+
+/* L'entête de la page */
+header {
+    background-color: rgb(0, 0, 0, 0.7);
+    margin: 0;
+    padding: 0;
+}
+
+.en-tete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+.logo a {
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* .menu {
+    position: sticky;
+} */
+
+/* Menu */
+ul li {
+    list-style: none;
+    display: inline-block;
+    position: relative;
+    margin-right: 1rem;
+}
+.active {
+    color: #000;
+}
+ul li a {
+    font-weight: small;
+    display: block;
+    padding: 0.5rem 0.5rem;
+    border-radius: 0.5rem;
+}
+
+
+/* Section accueil */
+.sect-accueil {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    min-height: 30vh;
+    background-image: url('/images/bc.PNG');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Section card */
+.sect-card {
+    margin-top: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card-img-top {
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+}
+.card {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 0.5rem;
+    border: none;
+    margin-left: 5rem;
+}
+
+.card-body {
+    padding: 1rem;
+}
+
+.card-body h4 {
+    font-family: 'Montserrat', sans-serif;
+}
+
+.card-body a {
+    padding: 0.5rem 1rem;
+}
+ /* Section card Dakar */
+.dakar-card {
+    text-align: left;
+    color: #000;
+    border-radius: 0.5rem;
+    background-color: rgba(162, 214, 156);
+}
+.dakar-card a {
+    background-color: #1cbb14;
+}
+
+/* Section card Le Lac Rose */
+.le-lac-rose-card {
+    text-align: left;
+    color: #000;
+    border-radius: 0.5rem;
+    background-color: rgb(197, 208, 241);
+}
+.le-lac-rose-card a {
+    background-color: #1039f2;
+}
+
+/* Section card La Casamance */
+.la-casamance-card {
+    text-align: left;
+    color: #000;
+    border-radius: 0.5rem;
+    background-color: rgb(238, 229, 173);
+}
+.la-casamance-card a {
+    background-color: #f1d922;
+}
+
+/* Section icone */
+.sect-icone{
+    margin-top: 2rem;
+    padding: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(197, 208, 241);
+}
+.icone {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 30px;
+}
+
+.icone img {
+  width: 35px;
+  height: 35px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto 12px;
+}
+.div-icone h4{
+    font-weight: bold;
+}
+
+/* Footer */
+.footer-decouverte {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #193b56;
+    color: #ffffff;
+    padding: 22px 0;
+    font-size: 16px;
+    width: 100%;
+}
+
+/* Liens des réseaux sociaux */
+.footer-link {
+    color: #ffffff;
+    margin-left: 18px;
+    text-decoration: underline;
+}
+
+
