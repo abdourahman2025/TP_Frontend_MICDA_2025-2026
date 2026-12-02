@@ -1,0 +1,89 @@
+ 
+/* Style général */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: #203b52;
+}
+
+
+/* Barre de navigation */
+.navbar {
+    background-color: #193850;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 15px;
+}
+
+
+/* Section accueil */
+.accueil {
+    background-image: url("images/paysage.jpeg");
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    min-height: 320px;
+}
+
+
+/* Texte de la section accueil */
+.texte-accueil {
+    background-color: rgba(0, 35, 60, 0.8);
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+
+/* Images des cartes */
+.card img {
+    height: 210px;
+    object-fit: cover;
+}
+
+.card {
+    border: none;
+}
+
+
+/* Couleur des cartes */
+.carte-verte {
+    background-color: #e2f7ed;
+}
+
+.carte-bleue {
+    background-color: #dfedfc;
+}
+
+.carte-jaune {
+    background-color: #fff5d9;
+}
+
+
+/* Section présentation */
+.presentation {
+    background-color: #edf2f6;
+}
+
+
+/* Pied de page */
+.pied-page {
+    background-color: #193850;
+    color: white;
+}
+
+
+/* Adaptation aux petits écrans */
+@media (max-width: 768px) {
+
+    .accueil {
+        padding: 25px;
+    }
+
+    .texte-accueil h1 {
+        font-size: 30px;
+    }
+
+}

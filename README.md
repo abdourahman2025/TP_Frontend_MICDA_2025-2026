@@ -1,12 +1,27 @@
-# TP Frontend — Master MICDA 2025-2026
+# Travaux pratiques – Master MICDA
 
-Ce repository est destiné au dépôt des projets de TP Frontend des étudiants du Master MICDA.
+Bienvenue dans mon dépôt GitHub consacré aux travaux pratiques réalisés dans le cadre de ma formation en Master MICDA.
 
-## Consignes
+## Objectif du dépôt
 
-- Chaque étudiant ou groupe doit créer sa propre branche.
-- Déposer les fichiers sources du projet.
-- Ajouter un README.md décrivant le projet et ses membres.
-- Créer une Pull Request vers la branche main pour soumettre le travail.
+Ce dépôt regroupe les différents exercices et projets réalisés en développement Frontend. Il permet de suivre ma progression et de présenter les compétences acquises.
 
-Enseignant : Dr Abdourahmane BALDÉ
+## Organisation du dépôt
+
+- **TP1** : Reproduction d'une page web de l'UN-CHK avec HTML et CSS.
+- **TP_BOOTSTRAP** : Création d'un site web de découverte du Sénégal avec HTML, CSS et Bootstrap.
+
+## Technologies utilisées
+
+- HTML5
+- CSS3
+- Bootstrap 5
+- Visual Studio Code
+- Git et GitHub
+
+## Auteur
+
+- Nom : Fatou Ndiaye
+- Formation : Master MICDA
+- Module : Frontend
+
