@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Découverte du Sénégal</title>
+  <!-- Bootstrap 5 CSS -->
+  
+  <!-- Bootstrap Icons -->
+  
+  <!-- CSS personnalisé -->
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1. BARRE DE NAVIGATION -->
+  <nav class="navbar navbar-expand-lg navbar-dark custom-navy py-3">
+    <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="#">
+        <span>📍</span> Sénégal
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-center gap-2">
+          <li class="nav-item">
+            <a class="nav-link active btn btn-primary text-dark fw-semibold px-3 py-1 rounded-1" href="#">Accueil</a>
+          </li>
+          <li class="nav-item"><a class="nav-link text-white" href="#decouvrir">Découvrir</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#lieux">Lieux touristiques</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#galerie">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. BANNIÈRE HERO -->
+  <header class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="hero-box p-4 p-md-5 rounded-3 text-white">
+        <h1 class="display-5 fw-bold mb-3">Découverte du Sénégal</h1>
+        <p class="lead mb-4">Un pays riche en culture, en paysages et en hospitalité.</p>
+        <a href="#lieux" class="btn btn-primary px-4 py-2 fw-semibold">Explorer maintenant</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. CARTES DES DESTINATIONS -->
+  <section id="lieux" class="py-5 bg-white">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Carte 1 : Dakar -->
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm card-dakar p-3">
+            <img src="image/dakar.png" class="card-img-top rounded-2 card-img-fixed" alt="Dakar">
+            <div class="card-body px-0 pb-0 d-flex flex-column">
+              <h5 class="card-title fw-bold text-dark">Dakar</h5>
+              <p class="card-text text-dark flex-grow-1">
+                La capitale du Sénégal, dynamique et moderne, offre un mélange unique de tradition et de modernité.
+              </p>
+              <div>
+                 <a href="#" class="btn btn-success btn-sm px-3 py-2 fw-semibold btn-detail" data-lieu="Dakar">En savoir plus</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 2 : Le Lac Rose -->
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm card-lacrose p-3">
+            <img src="image/lacrose.png" class="card-img-top rounded-2 card-img-fixed" alt="Le Lac Rose">
+            <div class="card-body px-0 pb-0 d-flex flex-column">
+              <h5 class="card-title fw-bold text-dark">Le Lac Rose</h5>
+              <p class="card-text text-dark flex-grow-1">
+                Célèbre pour ses eaux aux teintes particulières, le Lac Rose est une merveille naturelle du Sénégal.
+              </p>
+              <div>
+                <a href="#" class="btn btn-primary btn-sm px-3 py-2 fw-semibold btn-detail" data-lieu="Le Lac Rose">En savoir plus</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte 3 : La Casamance -->
+        <div class="col-md-4">
+          <div class="card h-100 border-0 shadow-sm card-casamance p-3">
+            <img src="image/casamance.png" class="card-img-top rounded-2 card-img-fixed" alt="La Casamance">
+            <div class="card-body px-0 pb-0 d-flex flex-column">
+              <h5 class="card-title fw-bold text-dark">La Casamance</h5>
+              <p class="card-text text-dark flex-grow-1">
+                Une région verdoyante connue pour ses paysages, ses traditions et son accueil chaleureux.
+              </p>
+              <div>
+                <a href="#" class="btn btn-warning text-dark btn-sm px-3 py-2 fw-semibold btn-detail" data-lieu="La Casamance">En savoir plus</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. SECTION ATOUTS (3 COLONNES) -->
+  <section id="decouvrir" class="py-5 section-atouts">
+    <div class="container">
+      <div class="row text-center g-4">
+
+        <div class="col-md-4">
+          <div class="fs-2 mb-2 text-secondary">📷
+          </div>
+          <h6 class="fw-bold text-dark">Des paysages uniques</h6>
+          <p class="text-dark mb-0">Plages, lacs, forêts et savanes à couper le souffle.</p>
+        </div>
+
+        <div class="col-md-4">
+          <div class="fs-2 mb-2 text-primary">
+            👥
+          </div>
+          <h6 class="fw-bold text-dark">Une culture riche</h6>
+          <p class="text-dark mb-0">Traditions, musique, gastronomie et artisanat.</p>
+        </div>
+
+        <div class="col-md-4">
+          <div class="fs-2 mb-2 text-success">🌱</div>
+          <h6 class="fw-bold text-dark">Un tourisme durable</h6>
+          <p class="text-dark mb-0">Découvrir et préserver les richesses du Sénégal.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PIED DE PAGE (FOOTER) -->
+  <footer id="contact" class="custom-navy text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center small">
+      <p class="mb-2 mb-md-0">© 2026 Découverte du Sénégal. Tous droits réservés.</p>
+      <div class="d-flex gap-3">
+        <a href="#" class="text-white text-decoration-underline">Facebook</a>
+        <a href="#" class="text-white text-decoration-underline">Instagram</a>
+        <a href="#" class="text-white text-decoration-underline">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<!-- Bootstrap 5 JS local -->
+<script src="js/bootstrap.bundle.min.js"></script>
+  <!-- JS personnalisé -->
+  <script src="script.js"></script>
+</body>
+</html>

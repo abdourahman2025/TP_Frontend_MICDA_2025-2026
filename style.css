@@ -1,0 +1,53 @@
+/* Couleur bleu nuit de la navbar et du footer */
+.custom-navy {
+  background-color: #13293d;
+}
+/* Bannière Hero */
+
+.hero-section {
+  min-height: 360px;
+  padding: 40px 0;
+  background: url('image/hero.png') center/cover no-repeat;
+}
+.hero-box {
+  display: none;
+}
+@media (max-width: 576px) {
+  .hero-box {
+    padding: 1.25rem !important;
+  }
+
+  .hero-box h1 {
+    font-size: 1.75rem;
+  }
+
+  .hero-box .lead {
+    font-size: 1rem;
+  }
+}
+/* Fonds pastel des 3 cartes */
+.card-dakar {
+  background-color: #eafaf1;
+}
+.card-lacrose {
+  background-color: #eaf2fb;
+}
+
+.card-casamance {
+  background-color: #fef9e7;
+}
+
+/* Section grise des atouts */
+.section-atouts {
+  background-color: #f1f3f5;
+}
+.card-text,
+.section-atouts p {
+  color: #000000 !important;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.card-img-fixed {
+  height: 190px;
+  object-fit: cover;
+}
