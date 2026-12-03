@@ -1,12 +1,18 @@
-# TP Frontend — Master MICDA 2025-2026
+# Projet TP Frontend – Master MICDA 2025-2026
 
-Ce repository est destiné au dépôt des projets de TP Frontend des étudiants du Master MICDA.
+## 1. Présentation du projet
+Site de présentation touristique du Sénégal : découverte de lieux (Dakar, Lac Rose, Casamance), culture et tourisme durable.
 
-## Consignes
+## 2. Technologies utilisées
+- HTML5
+- CSS3
+- Bootstrap 5
 
-- Chaque étudiant ou groupe doit créer sa propre branche.
-- Déposer les fichiers sources du projet.
-- Ajouter un README.md décrivant le projet et ses membres.
-- Créer une Pull Request vers la branche main pour soumettre le travail.
+## 3. Membre
+Cheikh Ahmadou Bamba Mbacké Seck
 
-Enseignant : Dr Abdourahmane BALDÉ
+## 4. Enseignant
+Dr Abdourahmane BALDÉ
+
+## 5. Lancement du projet
+Ouvrir le fichier `index.html` dans un navigateur.
