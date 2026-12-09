@@ -1,0 +1,27 @@
+:root {
+  --bleu-nuit: #1b3552;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+
+.bg-senegal { background-color: var(--bleu-nuit); }
+
+/* Hero */
+.hero {
+  min-height: 390px;
+  background: url("./images/hero.jpg") center / cover no-repeat;
+}
+.hero-box { background-color: rgba(27, 53, 82, 0.8); }
+
+/* Cartes */
+.card-vert  { background-color: #e6f6ec; }
+.card-bleu  { background-color: #e0eeff; }
+.card-jaune { background-color: #fff5d9; }
+
+.card-img-top {
+  height: 260px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+
+.btn-warning { color: #fff; }
