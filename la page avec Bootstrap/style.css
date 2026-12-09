@@ -1,0 +1,60 @@
+:root {
+  --navy: #1b3a57;
+}
+
+body { color: #1f2d3d; }
+
+/* Navbar */
+.navbar-senegal { background: var(--navy); }
+.navbar-senegal .navbar-brand { font-weight: 700; font-size: 1.9rem; }
+.navbar-senegal .nav-link { color: #fff; padding: .5rem 1rem; border-radius: .4rem; }
+.navbar-senegal .nav-link.active { background: #0d6efd; }
+.navbar-senegal .nav-link:hover:not(.active) { background: rgba(255, 255, 255, .12); }
+
+/* banniere */
+.banniere {
+  min-height: 315px;
+  display: flex;
+  align-items: center;
+  background: url("../images/banniere.jpg") center / cover no-repeat,
+              linear-gradient(135deg, #7f94a8, #0b3d91);
+}
+.banniere-box {
+  background: rgba(10, 45, 85, .72);
+  border-radius: .6rem;
+  padding: 2rem 1.5rem;
+  max-width: 735px;
+  color: #fff;
+}
+.banniere-box h1 { font-weight: 700; font-size: clamp(2rem, 4.5vw, 3.1rem); }
+
+/* Cartes */
+.card-lieu { border: 0; border-radius: .6rem; height: 100%; }
+.card-lieu .card-img-top {
+  height: 210px;
+  object-fit: cover;
+  border-radius: .5rem;
+  background: #cfd8e0;
+}
+.card-lieu .card-title { font-weight: 700; font-size: 1.6rem; }
+.card-lieu .card-text { color: #3b4a5a; }
+
+.bg-vert  { background: #e4f5e9; }
+.bg-bleu  { background: #dcebfd; }
+.bg-jaune { background: #fdf3d6; }
+
+.btn-vert { background: #198754; border-color: #198754; color: #fff; }
+.btn-vert:hover { background: #157347; color: #fff; }
+.btn-jaune { background: #ffc107; border-color: #ffc107; color: #fff; }
+.btn-jaune:hover { background: #e0a800; color: #fff; }
+
+/* Atouts */
+.atouts { background: #eef2f7; }
+.atouts h3 { font-size: 1.3rem; font-weight: 700; color: #1b3a57; }
+.atouts i { font-size: 2.2rem; }
+.icone-camera { color: #5a4a5e; }
+.icone-people { color: #4b2a7b; }
+
+/* Footer */
+footer { background: var(--navy); color: #fff; }
+footer a { color: #fff; }
