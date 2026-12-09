@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UN-CHK - Accueil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="téléchargement.png" class="logo"></img>
+    <nav id="navigation">
+      <a class="active" href="#">ACCUEIL</a>
+      <a href="#institution">INSTITUTION⌄</a>
+      <a href="#formations">FORMATIONS⌄</a>
+      <a href="#actualites">ACTUALITÉS</a>
+      <a href="#recherche">RECHERCHE⌄</a>
+      <a href="#vie">VIE ÉTUDIANTE⌄</a>
+      <a href="#service">SERVICE À LA COMMUNAUTÉ⌄</a>
+    </nav>
+    <button id="menuBtn">MENU ☰</button>
+    <button id="searchBtn" aria-label="Recherche">⌕</button>
+  </header>
+
+  <div id="searchBox" hidden>
+    <input id="searchInput" type="search" placeholder="Rechercher...">
+    <button id="searchSubmit">OK</button>
+    <button id="closeSearch">✕</button>
+    <p id="searchMessage"></p>
+  </div>
+
+  <main class="banner">
+    <div class="side-images"><span></span><span></span><span></span><span></span></div>
+    <div class="content">
+      <p class="contact">CONTACT</p>
+      <h1>APPEL À CANDIDATURES</h1>
+      <h2>Recrutement d'auditeurs pour la formation continue<br>Année académique 2025/2026</h2>
+      <div class="deadline">▦ &nbsp; Prolongation jusqu'au<br>samedi 03 octobre à 23h59</div>
+      <p class="phases">Phase 1 : Licence 1 et Master 1<br>Phase 2 : Licence 2 et 3, Master 2,<br>Certificats et Capacité 2 en Droit</p>
+    </div>
+    <div class="online">
+      <p>FORMATION</p>
+      <h2>100% <small>en ligne</small></h2>
+      <div class="access">Accessible où que vous soyez</div>
+      <a href="https://admission.unchk.sn/" target="_blank" rel="noopener">☝ Postulez ici</a>
+      <small class="url">https://admission.unchk.sn</small>
+    </div>
+    <button class="arrow left" id="prevBtn" aria-label="Précédent">❮</button>
+    <button class="arrow right" id="nextBtn" aria-label="Suivant">❯</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
