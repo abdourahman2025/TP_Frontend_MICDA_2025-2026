@@ -26,11 +26,6 @@ body { color: #2b3a4a; }
 .card-blue   { background-color: #dce9fb; }
 .card-yellow { background-color: #fdf3d8; }
 
-/* Espaces image (à remplacer par de vraies photos dans images/) */
-.img-placeholder { height: 210px; }
-.img-dakar     { background: linear-gradient(180deg, #8ec5d6 0%, #1c6b7a 60%, #14343a 100%); }
-.img-lac       { background: linear-gradient(180deg, #f2994a 0%, #c0562b 55%, #6b8f3a 100%); }
-.img-casamance { background: linear-gradient(180deg, #dfe6ea 0%, #9aa5ab 55%, #5b6468 100%); }
 
 /* Avantages */
 .feature-icon { font-size: 2rem; }
