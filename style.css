@@ -1,0 +1,178 @@
+
+    :root {
+      --navy-bar: #193b5a;
+      --footer-bg: #16324d;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #212529;
+      background-color: #ffffff;
+    }
+
+    /* Barre de navigation */
+    .navbar-custom {
+      background-color: var(--navy-bar);
+      padding-top: 0.65rem;
+      padding-bottom: 0.65rem;
+    }
+
+    .navbar-custom .navbar-brand {
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 1.25rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+    }
+
+    .navbar-custom .nav-link {
+      color: rgba(255, 255, 255, 0.88);
+      font-size: 0.9rem;
+      padding: 0.35rem 0.85rem;
+      border-radius: 0.375rem;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .navbar-custom .nav-link:hover {
+      color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .navbar-custom .nav-link.active {
+      color: #ffffff;
+      background-color: #0d6efd;
+      font-weight: 500;
+    }
+
+    /* Bannière héroïque */
+    .hero-section {
+      position: relative;
+      min-height: 330px;
+      background:
+        linear-gradient(90deg, rgba(16, 42, 68, 0.45) 0%, rgba(16, 42, 68, 0.15) 65%, rgba(16, 42, 68, 0.1) 100%),
+        url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80")
+        center / cover no-repeat;
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-box {
+      background-color: rgba(24, 54, 82, 0.68);
+      backdrop-filter: blur(2px);
+      border-radius: 0.5rem;
+      padding: 1.75rem 2rem;
+      max-width: 560px;
+      color: #ffffff;
+    }
+
+    .hero-box h1 {
+      font-weight: 700;
+      font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+      margin-bottom: 0.5rem;
+    }
+
+    .hero-box p {
+      font-size: 1rem;
+      margin-bottom: 1.25rem;
+      color: rgba(255, 255, 255, 0.92);
+    }
+
+    /* Cartes régionales */
+    .destination-card {
+      border: none;
+      border-radius: 0.5rem;
+      overflow: hidden;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      height: 100%;
+    }
+
+    .destination-card .card-img-top {
+      height: 195px;
+      object-fit: cover;
+      border-radius: 0.375rem;
+    }
+
+    .destination-card .card-body {
+      padding: 1rem 0.25rem 0.5rem;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .destination-card .card-title {
+      font-weight: 700;
+      font-size: 1.15rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .destination-card .card-text {
+      font-size: 0.9rem;
+      color: #495057;
+      line-height: 1.45;
+      margin-bottom: 1rem;
+    }
+
+    .card-wrapper-dakar {
+      background-color: #e8f5ec;
+      padding: 0.85rem;
+      border-radius: 0.5rem;
+      height: 100%;
+    }
+
+    .card-wrapper-lac {
+      background-color: #eaf2fc;
+      padding: 0.85rem;
+      border-radius: 0.5rem;
+      height: 100%;
+    }
+
+    .card-wrapper-casamance {
+      background-color: #fdf5dc;
+      padding: 0.85rem;
+      border-radius: 0.5rem;
+      height: 100%;
+    }
+
+    /* Section points forts */
+    .features-section {
+      background-color: #f4f6f8;
+      padding: 2.5rem 0;
+    }
+
+    .feature-icon {
+      font-size: 1.65rem;
+      margin-bottom: 0.5rem;
+      display: inline-block;
+    }
+
+    .feature-title {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .feature-desc {
+      font-size: 0.875rem;
+      color: #495057;
+      max-width: 280px;
+      margin: 0 auto;
+    }
+
+    /* Pied de page */
+    .footer-custom {
+      background-color: var(--footer-bg);
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 0.85rem;
+      padding: 0.9rem 0;
+    }
+
+    .footer-custom a {
+      color: #ffffff;
+      text-decoration: underline;
+      margin-left: 1rem;
+    }
+
+    .footer-custom a:hover {
+      opacity: 0.85;
+    }
+  
