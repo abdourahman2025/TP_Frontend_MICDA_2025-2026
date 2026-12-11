@@ -1,0 +1,34 @@
+/* Personnalisation légère par-dessus Bootstrap */
+:root {
+  --navy: #16324f;
+  --light-blue: #eef2f7;
+}
+
+body { color: #2b3a4a; }
+
+.bg-navy { background-color: var(--navy) !important; }
+.bg-light-blue { background-color: var(--light-blue); }
+
+/* Navbar : lien actif en pastille bleue */
+.navbar .nav-link { color: #fff; padding: .5rem .9rem; }
+.navbar .nav-link.active { background-color: #0d6efd; color: #fff; }
+.navbar .nav-link:hover:not(.active) { color: #9fc5ff; }
+
+/* Hero */
+.hero {
+  min-height: 320px;
+  background: url("https://www.shutterstock.com/image-photo/drone-view-dakar-coastal-cityscape-260nw-2740435701.jpg") center/cover no-repeat;
+}
+.hero-box { background: rgba(22, 50, 79, .75); }
+
+/* Cartes colorées */
+.card-green  { background-color: #e3f5ea; }
+.card-blue   { background-color: #dce9fb; }
+.card-yellow { background-color: #fdf3d8; }
+
+
+/* Avantages */
+.feature-icon { font-size: 2rem; }
+.text-purple { color: #5b2c83; }
+
+footer a { text-decoration: underline; }
