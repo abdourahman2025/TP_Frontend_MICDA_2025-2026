@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Université Numérique Teranga | Accueil</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Barre supérieure -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <span>📍 Dakar, Sénégal</span>
+      <span>✉ contact@unt-teranga.example &nbsp;|&nbsp; ☎ +221 772869790</span>
+    </div>
+  </div>
+
+  <!-- En-tête -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#accueil" class="logo">
+        <span class="logo-mark">UNT</span>
+        <span class="logo-text">Université Numérique<br><strong>Teranga</strong></span>
+      </a>
+      <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="#accueil" class="active">Accueil</a></li>
+          <li><a href="#formations">Formations</a></li>
+          <li><a href="#actualites">Actualités</a></li>
+          <li><a href="#chiffres">L'université</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#inscription" class="btn btn-small">Inscription</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Slider -->
+    <section class="slider" id="accueil">
+      <div class="slide active s1">
+        <div class="slide-content">
+          <h1>Apprendre autrement, où que vous soyez</h1>
+          <p>Des formations numériques accessibles à tous les étudiants du pays.</p>
+          <a href="#formations" class="btn">Découvrir les formations</a>
+        </div>
+      </div>
+      <div class="slide s2">
+        <div class="slide-content">
+          <h1>Inscriptions 2027/2028 ouvertes</h1>
+          <p>Licence, Master : déposez votre dossier en ligne dès maintenant.</p>
+          <a href="#inscription" class="btn">Je m'inscris</a>
+        </div>
+      </div>
+      <div class="slide s3">
+        <div class="slide-content">
+          <h1>Une pédagogie tournée vers l'emploi</h1>
+          <p>Projets concrets, stages et partenariats avec les entreprises locales.</p>
+          <a href="#actualites" class="btn">Lire nos actualités</a>
+        </div>
+      </div>
+      <button class="arrow prev" id="prev" aria-label="Précédent">&#10094;</button>
+      <button class="arrow next" id="next" aria-label="Suivant">&#10095;</button>
+      <div class="dots" id="dots"></div>
+    </section>
+
+    <!-- Accès rapides -->
+    <section class="quick">
+      <div class="container quick-grid">
+        <a href="#" class="quick-item"><span>🎓</span>Espace étudiant</a>
+        <a href="#" class="quick-item"><span>📚</span>Bibliothèque</a>
+        <a href="#" class="quick-item"><span>📅</span>Calendrier académique</a>
+        <a href="#" class="quick-item"><span>💻</span>Plateforme e-learning</a>
+      </div>
+    </section>
+
+    <!-- Formations -->
+    <section class="section" id="formations">
+      <div class="container">
+        <h2 class="title">Nos formations</h2>
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">⚙️</div>
+            <h3>Informatique &amp; Numérique</h3>
+            <p>Développement web, réseaux, cybersécurité, intelligence artificielle.</p>
+            <a href="#">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">📊</div>
+            <h3>Gestion &amp; Économie</h3>
+            <p>Management, comptabilité, entrepreneuriat et finance digitale.</p>
+            <a href="#">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌍</div>
+            <h3>Lettres &amp; Sciences humaines</h3>
+            <p>Communication, langues, droit et sciences sociales.</p>
+            <a href="#">En savoir plus →</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🌱</div>
+            <h3>Sciences &amp; Environnement</h3>
+            <p>Agronomie, énergies renouvelables et développement durable.</p>
+            <a href="#">En savoir plus →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Chiffres clés -->
+    <section class="stats" id="chiffres">
+      <div class="container stats-grid">
+        <div><strong class="count" data-target="25000">0</strong><span>Étudiants</span></div>
+        <div><strong class="count" data-target="320">0</strong><span>Enseignants</span></div>
+        <div><strong class="count" data-target="45">0</strong><span>Formations</span></div>
+        <div><strong class="count" data-target="14">0</strong><span>Centres régionaux</span></div>
+      </div>
+    </section>
+
+    <!-- Actualités -->
+    <section class="section section-alt" id="actualites">
+      <div class="container">
+        <h2 class="title">Actualités</h2>
+        <div class="news">
+          <article class="news-item">
+            <div class="news-img n1"></div>
+            <div class="news-body">
+              <time>10 décembre 2026</time>
+              <h3>Ouverture des inscriptions en Master</h3>
+              <p>Les candidatures sont ouvertes jusqu'au 31 janvier. Consultez les conditions d'accès.</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-img n2"></div>
+            <div class="news-body">
+              <time>5 décembre 2026</time>
+              <h3>Journée portes ouvertes</h3>
+              <p>Rencontrez les équipes pédagogiques et découvrez nos parcours.</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-img n3"></div>
+            <div class="news-body">
+              <time>28 novembre 2026</time>
+              <h3>Nouveau partenariat avec les entreprises</h3>
+              <p>Des stages et des projets professionnels pour nos étudiants de dernière année.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Appel à l'action -->
+    <section class="cta" id="inscription">
+      <div class="container">
+        <h2>Prêt à rejoindre l'Université Teranga ?</h2>
+        <p>Créez votre compte et déposez votre candidature en quelques minutes.</p>
+        <a href="#" class="btn btn-light">Candidater en ligne</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div>
+        <h4>Université Numérique Teranga</h4>
+        <p>Établissement fictif créé pour un exercice de développement web.</p>
+      </div>
+      <div>
+        <h4>Liens utiles</h4>
+        <ul>
+          <li><a href="#formations">Formations</a></li>
+          <li><a href="#actualites">Actualités</a></li>
+          <li><a href="#inscription">Inscription</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>Dakar, Sénégal<br>contact@unt-teranga.example<br>+221 772869790</p>
+      </div>
+    </div>
+    <div class="copy">© 2026 Université Numérique Teranga (site fictif) – Tous droits réservés</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
