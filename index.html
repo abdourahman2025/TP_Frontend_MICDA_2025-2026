@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Accueil UNCHK</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  </head>
+  <body>
+    <!-- entête -->
+    <header>
+      <div class="navbar-container-fluid">
+        <div class="logo">
+          <img src="images/logo.jpg" alt="Logo de l'UNCHK" />
+        </div>
+    
+        <nav>
+          <ul>
+            <li><a href="#" class="active">ACCUEIL</a></li>
+            <!--Institution-->
+            <li><a href="#">INSTITUTION</a>
+              <ul>
+                <li><a href="#">Mot du Recteur</a></li>
+                <li><a href="#">Presentation</a>
+                  <ul>
+                    <li><a href="#">Dates Marquantes</a></li>
+                    <li><a href="#">Historique et parrain</a></li>
+                  </ul>
+                  </li>
+                <li><a href="#">Gouvernance</a>
+                  <ul>
+                      <li><a href="#">Conseil d'Administration</a></li>
+                      <li><a href="#">Conseil Academique</a></li>
+                      <li><a href="#">Recteur</a></li>
+                      <li><a href="#">Secretaire General</a></li>
+                  </ul>
+                </li>
+                <li><a href="#">Organigramme</a></li>
+                <li><a href="#">L'Université en chiffres</a></li>
+                <li><a href="#">Directions & Poles</a></li>
+              </ul>
+            </li>
+            <!--Formations-->
+            <li><a href="#">FORMATIONS</a>
+              <ul>
+                <li><a href="#">Formation initiale</a>
+                  <ul>
+                    <li><a href="#">POLE LETTRES, SCIENCES HUMAINES ET DE L'EDUCATION (LSHE)</a></li>
+                    <li><a href="#">POLE SCIENCES ECONOMIQUES, JURIDIQUE ET DE L'ADMINISTRATION (SEJA)</a></li>
+                    <li><a href="#">POLE SCIENCES, TECHNOLOGIES ET NUMERIQUE (STN)</a></li>
+                  </ul>
+                </li>
+                <li><a href="#">Formation continue</a></li>
+                <li><a href="#">Modele pedagogique</a></li>
+                <li><a href="#">Admission</a></li>
+              </ul>
+            </li>
+            <!--ACTUALITES-->
+            <li><a href="#">ACTUALITES</a></li>
+            <!--RECHERCHE-->
+            <li><a href="#">RECHERCHE</a>
+              <ul>
+                <li><a href="#">Pole Innovation et Expertise pour le Developpement (PIED)</a></li>
+                <li><a href="#">Chercheurs</a></li>
+                <li><a href="#">Ecole doctorale (ED)</a></li>
+                <li><a href="#">Ressources numériques</a></li>
+              </ul>
+            </li>
+            <!--Vie etudiant-->
+            <li><a href="#">VIE ETUDIANTE</a>
+              <ul>
+                <li><a href="#">Representation etudiantine</a></li>
+                <li><a href="#">Presentation des BENO, CRENO,FNE-UN</a></li>
+                <li><a href="#">Vie associative</a></li>
+                <li><a href="#">MSE-UNCHK</a></li>
+                <li><a href="#">ASC ENO</a></li>
+              </ul>
+            </li>
+            <!--SERVICE A LA COMMUNAUTE-->
+            <li><a href="#">SERVICE A LA COMMUNAUTE</a>
+              <ul>
+                <li><a href="#">S.A.C propose par les acteurs internes</a></li>
+                <li><a href="#">S.A.C integre dans les curricula</a></li>
+                <li><a href="#">S.A.C propose par les communautes</a></li>
+              </ul>
+            </li>
+            <!--CONTACT-->
+            <li><a href="#">CONTACT</a></li>
+          </ul>
+        </nav>
+        <!-- Bouton menu et recherche -->
+        <div class="header-right">
+          <span class="menu-label">MENU</span>
+          <button class="btn-menu"><i class="fa-solid fa-bars-staggered"></i></button>
+          <button class="btn-search"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+      </div>
+    </header>
+
+      <!--carrousel-->
+      <section class="carousel">
+        <div class="slides" id="slides">
+          <div class="slide" id="img1">
+            <img src="images/image1.png" alt="Appel candidatures">
+          </div>
+
+          <div class="slide" id="img2">
+            <img src="images/image2.png" alt="Eno jokko">
+          </div>
+
+          <div class="slide" id="img3">
+            <img src="images/image3.png" alt="Appel candidatures">
+          </div>
+        </div>
+        <!-- flèches -->
+        <button class="fleche gauche" onclick="changerSlide(-1)">❮</button>
+        <button class="fleche droite" onclick="changerSlide(1)">❯</button>
+    </section>
+
+        <!--Formations et admissions-->
+    <section class="acces-rapide">
+      <!--bloc orange-->
+      <a href="#" class="carte orange">
+        <div class="carte-gauche">
+          <i class="fa-solid fa-book-open-reader"></i>
+        </div>
+        <div class="carte-milieu">
+          <h3>NOS FORMATIONS</h3>
+        </div>
+        <div class="carte-fleche">
+          <span>→</span>
+        </div>
+      </a>
+      <!--Bloc bleu-->
+      <a href="#" class="carte bleu">
+        <div class="carte-gauche">
+          <i class="fa-solid fa-folder-open"></i>
+        </div>
+        <div class="carte-milieu">
+          <h3>ADMISSION</h3>
+        </div>
+        <div class="carte-fleche">
+          <span>→</span>
+        </div>
+      </a>
+    </section>
+
+    <!--Vision / Valeurs / Axes Stratégiques-->
+    <section class="onglets">
+      <a href="#">Vision</a>
+      <a href="#">Valeurs</a>
+      <a href="#">Axes Stratégiques</a>
+    </section>
+
+    <!--Actualités et communiqués-->
+<section class="actualites">
+  <div class="actualites-container">
+    <h2 class="titre-section">ACTUALITÉS</h2>
+    <div class="actualites-grid">
+      <!--Articles-->
+      <div class="articles">
+        <!--Article 1-->
+        <article class="carte-actu">
+          <a href="#">
+            <img src="images/actualite1.jpg" alt="Rendez-vous de la Recherche">
+          </a>
+          <div class="actu-texte">
+            <h3><a href="#">«Rendez-vous de la Recherche» : l'UN-CHK outille ses étudiants aux nouvelles pratiques de la recherche bibliographique</a></h3>
+            <span class="date">8 décembre 2026</span>
+            <p>L'Université numérique Cheikh Hamidou Kane (UN-CHK), à travers son Pôle d'Innovation et d'Expertise pour le Développement (PIED), en collaboration avec les pôles académiques,</p>
+            <a href="#" class="lire-suite">Lire la suite <span>→</span></a>
+          </div>
+        </article>
+        <!--Article 2-->
+        <article class="carte-actu">
+          <a href="#">
+            <img src="images/actualite2.jpg" alt="Héritage Cheikh Hamidou Kane">
+          </a>
+          <div class="actu-texte">
+            <h3><a href="#">L'UN-CHK réaffirme son attachement à l'héritage de son illustre parrain Cheikh Hamidou KANE</a></h3>
+            <span class="date">8 décembre 2026</span>
+            <p>Une délégation de l'Université numérique Cheikh Hamidou Kane (UN-CHK) s'est rendue ce mercredi 02 décembre 2026 au domicile familial de son illustre parrain</p>
+            <a href="#" class="lire-suite">Lire la suite <span>→</span></a>
+          </div>
+        </article>
+        <a href="#" class="plus-articles">Plus d'articles</a>
+      </div>
+      <!--Communiqués-->
+      <aside class="communiques">
+        <h3><i class="fa-solid fa-newspaper"></i> COMMUNIQUÉS</h3>
+        <a href="#" class="communique-item">
+          <p>Renouvellement des bureaux des clubs des étudiants</p>
+          <span>8 décembre 2026</span>
+        </a>
+        <a href="#" class="communique-item">
+          <p>Treizième édition de la série de conférences «ENO JOKKO»</p>
+          <span>7 décembre 2026</span>
+        </a>
+        <a href="#" class="communique-item">
+          <p>Processus électoral de représentation des étudiants dans les ENO (2026) – résultats définitifs</p>
+          <span>4 décembre 2026</span>
+        </a>
+        <a href="#" class="communique-item">
+          <p>Rentrée académique 2026 – 2027</p>
+          <span>4 décembre 2026</span>
+        </a>
+        <a href="#" class="plus-communiques">Plus de communiqués</a>
+      </aside>
+
+    </div>
+  </div>
+</section>
+
+<!--UN-CHK en chiffres-->
+<section class="chiffres">
+ <h2 class="titre">UN-CHK EN CHIFFRES</h2>
+  <div class="haut">
+    <!--bande1-->
+    <div class="case">
+      <div class="texte-haut vert">
+        <p class="nombre">1ère</p>
+        <p class="texte">UNIVERSITÉ PUBLIQUE NUMÉRIQUE</p>
+      </div>
+      <div class="photo bleu-fonce">
+        <img src="images/etudiant.png" alt="Etudiant">
+      </div>
+    </div>
+    <!--bande2-->
+    <div class="case">
+      <div class="texte-haut jaune">
+        <p class="nombre">19</p>
+        <p class="texte">LICENCES</p>
+      </div>
+      <div class="photo jaune">
+        <img src="images/etudiant licences.png" alt="Etudiant Licences">
+      </div>
+    </div>
+    <!--bande3-->
+    <div class="case">
+      <div class="texte-haut bleu-clair">
+        <p class="nombre">26</p>
+        <p class="texte">MASTERS</p>
+      </div>
+      <div class="photo bleu-clair">
+        <img src="images/etudiant master.png" alt="Masters">
+      </div>
+    </div>
+  </div>
+  <!--Les chiffres du bas-->
+  <div class="bas">
+    <div><span class="gros">73 797</span> ÉTUDIANTS</div>
+    <div><span class="gros">425</span> PATS</div>
+    <div><span class="gros">536</span> ENSEIGNANTS ASSOCIÉS</div>
+    <div><span class="gros">638</span> TUTEURS</div>
+  </div>
+  <!--plus de chiffres-->
+  <a href="#" class="plus">Plus de chiffres</a>
+</section>
+
+<!--vie estudiantine-->
+<section class="vie">
+  <!--partie gauche-->
+  <div class="gauche">
+    <h2>Vie<br>estudiantine</h2>
+    <img src="images/etudiant1.png" alt="Étudiant">
+    <a href="#" class="savoir">En savoir plus</a>
+  </div>
+  <!--partie milieu-->
+  <div class="milieu">
+    <div class="milieu-haut">
+      <a href="#" class="lien-coupe">Coupe du Recteur <span>→</span></a>
+    </div>
+    <div class="milieu-bas">
+      <p>Nos étudiants créent une<br>communauté dynamique et<br>inclusive</p>
+    </div>
+  </div>
+  <!--photo droite-->
+  <div class="droite">
+    <img src="images/etudiant sport.png" alt="Footballeur">
+  </div>
+</section>
+
+<!--pied de page-->
+<footer class="footer">
+  <!--Liste en 4 colonnes-->
+  <div class="footer-haut">
+    <div class="col">
+      <h3>A PROPOS DE L'UN-CHK</h3>
+      <a href="#">Présentation</a>
+      <a href="#">Gouvernance</a>
+      <a href="#">Organigramme</a>
+      <a href="#">Directions et Pôles</a>
+    </div>
+
+    <div class="col">
+      <h3>NOS FORMATIONS</h3>
+      <a href="#">Formation initiale</a>
+      <a href="#">Formation continue</a>
+    </div>
+
+    <div class="col">
+      <h3>LIENS UTILES</h3>
+      <a href="#">MESRI</a>
+      <a href="#">ANSTS</a>
+      <a href="#">CAMES</a>
+      <a href="#">ANAQ-Sup</a>
+      <a href="#">AUF</a>
+    </div>
+
+    <div class="col">
+      <h3>CONTACT</h3>
+      <p>Cité du savoir - Diamniadio, Castors, avenue Bourguiba, rue n°13</p>
+      <p class="gras">+221 30 108 41 53 -<br>contact@unchk.edu.sn</p>
+    </div>
+
+  </div>
+
+  <!--reseaux et slogan-->
+  <div class="footer-milieu">
+    <div class="reseaux">
+      <a href="#">f</a>
+      <a href="#">X</a>
+      <a href="#">in</a>
+      <a href="#">◎</a>
+      <a href="#">▶</a>
+    </div>
+    <p class="slogan">Foo Nekk Foofu La !</p>
+  </div>
+
+  <!--barre en bas-->
+  <div class="footer-bas">
+    <p>Copyright © 2025 UN-CHK. Tous les droits sont réservés.</p>
+  </div>
+</footer>
+
+
+    <script>
+  let slidesContainer = document.getElementById("slides");
+  let slides = document.querySelectorAll(".slide");
+  let index = 0;
+
+  function allerA(n){
+    index = n;
+    if(index >= slides.length) index = 0;
+    if(index < 0) index = slides.length - 1;
+
+    // On fait défiler le carrousel, pas la page
+    slidesContainer.scrollTo({
+      left: index * slidesContainer.clientWidth,
+      behavior: "smooth"
+    });
+  }
+
+  function changerSlide(n){
+    allerA(index + n);
+  }
+
+  // Défile tout seul toutes les 5 secondes
+  setInterval(() => {
+    changerSlide(1);
+  }, 5000);
+</script>
+  </body>
+</html>
