@@ -1,0 +1,16 @@
+body { color: #223a52; }
+.bleu-nuit { background-color: #1a3550; }
+
+.navbar-dark .navbar-nav .nav-link { color: #fff; }
+.navbar-dark .navbar-nav .nav-link.active { background-color: #0d7ef0; color: #000; }
+
+.banniere { background: url("images/banniere.jpg") center / cover no-repeat; }
+.boite { background-color: rgba(15, 40, 65, 0.7); }
+
+.photo { width: 100%; height: 200px; object-fit: cover; }
+
+.carte-verte { background-color: #e5f8ee; }
+.carte-bleue { background-color: #e0efff; }
+.carte-jaune { background-color: #fff6da; }
+
+.atouts { background-color: #edf2f7; }
