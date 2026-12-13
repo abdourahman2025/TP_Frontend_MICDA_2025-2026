@@ -1,0 +1,60 @@
+html {
+  font-size: clamp(14px, 1.25vw, 24px);
+}
+
+@media (max-width: 991.98px) {
+  html {
+    font-size: 16px;
+  }
+}
+body {
+  color: #243447;
+}
+.bg-fond {
+  background-color: #183650;
+}
+.pied {
+  background-color: #183650; 
+  color: #ffffff;      
+}
+.pied a {
+  color: #ffffff;
+}
+
+.pied a:hover {
+  color: #cfe3ff;
+}
+.bg-success-subtle { background-color: #e4f8ed !important; }  /* vert clair */
+.bg-primary-subtle { background-color: #deefff !important; }  /* bleu clair */
+.bg-warning-subtle { background-color: #fef5d6 !important; }  /* jaune clair */
+.btn-success {
+  --bs-btn-bg: #298159;
+  --bs-btn-border-color: #298159;
+  --bs-btn-hover-bg: #22694a;
+  --bs-btn-hover-border-color: #22694a;
+  --bs-btn-active-bg: #1f6143;
+  --bs-btn-active-border-color: #1f6143;
+}
+.navbar {
+  min-height: 4.5rem;
+}
+.hero {
+  background-image: url("decouverte\ du\ senegal.jpg");
+  background-size: cover;
+  background-position: center;
+  background-color: #2c5f8a;
+}
+.hero-boite {
+  background-color: rgba(27, 54, 82, 0.75);
+  max-width: 46rem;
+  margin-left: 1rem;
+}
+.img-carte {
+  height: 13.1rem;
+  object-fit: cover;
+  background-color: #cfd8dc; 
+}
+.section-gris {
+  background-color: #edf2f7;
+  padding: 2.75rem 0;
+}
