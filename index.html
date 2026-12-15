@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Découverte du Sénégal</title>
+
+    <!-- Bootstrap 5.3.9 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+        integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Fichier CSS personnalisé -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom position-sticky" style="top: 0; z-index: 100;">
+        <div class="container-fluid px-4">
+
+            <a class="navbar-brand fw-bold fs-4" href="#accueil">
+                <i class="fa-solid fa-map-pin" style="color: rgb(230, 99, 126);"></i> Sénégal
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNavigation"
+                aria-controls="menuNavigation" aria-expanded="false" aria-label="Ouvrir le menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="menuNavigation">
+
+                <ul class="navbar-nav gap-lg-2">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#accueil">Accueil</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#decouvrir">Découvrir</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#lieux">Lieux touristiques</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#galerie">Galerie</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- SECTION ACCUEIL / HERO -->
+    <header class="hero-section" id="accueil">
+
+        <div class="container-fluid px-4">
+
+            <div class="hero-content">
+
+                <h1 class="display-5 fw-bold">
+                    Découverte du Sénégal
+                </h1>
+
+                <p class="fs-6">
+                    Un pays riche en culture, en paysages et en hospitalité.
+                </p>
+
+                <a href="#decouvrir" class="btn btn-primary btn-lg">
+                    Explorer maintenant
+                </a>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- SECTION DESTINATIONS -->
+    <section class="destinations py-3" id="decouvrir">
+
+        <div class="container-fluid px-3">
+
+            <div class="row g-3">
+
+                <!-- CARTE 1 : DAKAR -->
+                <div class="col-lg-4 col-md-6" id="lieux">
+
+                    <div class="card destination-card card-green h-100">
+
+                        <img src="./img/masjid_divin.jpg" class="card-img-top" alt="Paysage maritime">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title fw-bold">
+                                Dakar
+                            </h5>
+
+                            <p class="card-text">
+                                La capitale du Sénégal, dynamique et moderne,
+                                offre un mélange unique de tradition et de modernité.
+                            </p>
+
+                            <a href="#contact" class="btn btn-success">
+                                En savoir plus
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- CARTE 2 : LAC ROSE -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card destination-card card-blue h-100">
+
+                        <img src="./img/lac_rose.jpg" class="card-img-top" alt="Paysage naturel">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title fw-bold">
+                                Le Lac Rose
+                            </h5>
+
+                            <p class="card-text">
+                                Célèbre pour ses eaux aux teintes particulières,
+                                le Lac Rose est une merveille naturelle du Sénégal.
+                            </p>
+
+                            <a href="#contact" class="btn btn-primary">
+                                En savoir plus
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- CARTE 3 : CASAMANCE -->
+                <div class="col-lg-4 col-md-6">
+
+                    <div class="card destination-card card-yellow h-100">
+
+                        <img src="./img/cassoumay.jpg" class="card-img-top" alt="Forêt verdoyante">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title fw-bold">
+                                La Casamance
+                            </h5>
+
+                            <p class="card-text">
+                                Une région verdoyante connue pour ses paysages,
+                                ses traditions et son accueil chaleureux.
+                            </p>
+
+                            <a href="#contact" class="btn btn-warning text-white">
+                                En savoir plus
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SECTION AVANTAGES -->
+    <section class="features py-5" id="galerie">
+
+        <div class="container">
+
+            <div class="row text-center g-4">
+
+                <!-- AVANTAGE 1 -->
+                <div class="col-md-4">
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-camera"></i>
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Des paysages uniques
+                        </h5>
+
+                        <p>
+                            Plages, lacs, forêts et savanes à couper le souffle.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AVANTAGE 2 -->
+                <div class="col-md-4">
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-solid fa-users"></i>
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Une culture riche
+                        </h5>
+
+                        <p>
+                            Traditions, musique, gastronomie et artisanat.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AVANTAGE 3 -->
+                <div class="col-md-4">
+
+                    <div class="feature-item">
+
+                        <div class="feature-icon">
+                            <i class="fa-brands fa-pagelines"></i>
+                        </div>
+
+                        <h5 class="fw-bold">
+                            Un tourisme durable
+                        </h5>
+
+                        <p>
+                            Découvrir et préserver les richesses du Sénégal.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer text-center text-white py-3" id="contact">
+
+        <p class="mb-0">
+            &copy; 2026 Découverte du Sénégal - Tous droits réservés.
+        </p>
+
+    </footer>
+
+
+    <!-- Bootstrap 5.3.9 JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IE0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous">
+        </script>
+
+</body>
+
+</html>
