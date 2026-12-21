@@ -1,0 +1,621 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+/* --- HEADER --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 0 0 15px;
+    position: relative;
+    height: 115px;
+    background-color: white;
+}
+
+header img {
+    width: 170px;
+    align-self: center;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    margin-top: 8px;
+}
+
+header nav ul li {
+    position: relative;
+    align-self: flex-start;
+}
+
+header nav ul a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #111111;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 35px 8px;
+    white-space: nowrap;
+    height: 95px;
+    box-sizing: border-box;
+}
+
+header nav ul a:hover {
+    background-color: #d39e00;
+    color: white;
+}
+
+/* Sous-menus déroulants corrigés */
+header nav ul li ul {
+    display: none;
+    position: absolute;
+    background-color: white;
+    flex-direction: column;
+    top: 100%;
+    left: 0;
+    min-width: 220px;
+    z-index: 100;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+header nav ul li:hover ul {
+    display: flex;
+}
+
+header nav ul li ul a {
+    padding: 12px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    border-bottom: 1px solid #eeeeee;
+    height: auto;
+}
+
+.accueil-actif {
+    display: flex;
+    align-items: center;
+    padding: 35px 15px;
+    background-color: #0073b7;
+    color: white;
+    height: 95px;
+    box-sizing: border-box;
+}
+
+/* Onglet CONTACT corrigé */
+.lien-contact {
+    z-index: 10;
+    position: absolute;
+    top: 115px;
+    left: 215px;
+    background-color: white;
+}
+
+.lien-contact a {
+    height: auto;
+    padding: 10px 15px;
+    text-transform: uppercase;
+}
+
+/* Partie droite du header */
+.header-droite {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+header button {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border: none;
+    background-color: #f7f5f5;
+    padding: 0 25px;
+    height: 100%;
+    cursor: pointer;
+}
+
+header button .icone-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #0073b7;
+    padding: 5px;
+    box-sizing: border-box;
+    align-items: flex-end;
+}
+
+#num1 { background-color: white; height: 2px; width: 70%; }
+#num2 { background-color: white; height: 2px; width: 50%; }
+#num3 { background-color: white; height: 2px; width: 20%; }
+
+header div.barrebleue {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0073b7;
+    height: 100%;
+    width: 50px;
+    cursor: pointer;
+}
+
+.fa-magnifying-glass {
+    padding: 10px;
+    background-color: orange;
+    border-radius: 50%;
+    color: white;
+}
+
+/* --- BANNIÈRE --- */
+.banniere-rose {
+    display: flex;
+    height: 500px;
+    background-color: #fdf2f5;
+    position: relative;
+}
+
+.banniere-gauche {
+    width: 50%;
+    height: 100%;
+}
+
+.banniere-gauche img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.banniere-droite {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 50%;
+    padding: 0 60px;
+    gap: 15px;
+    text-align: right;
+    box-sizing: border-box;
+    color: #333;
+}
+
+.text1 {
+    font-size: 64px;
+    color: #e83e8c;
+}
+
+.text-pink, .fa-ribbon {
+    color: #e83e8c;
+}
+
+.fleche-gauche, .fleche-droite {
+    position: absolute;
+    transform: translateY(-50%);
+    top: 50%;
+    border: none;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 15px;
+    cursor: pointer;
+}
+.fleche-gauche { left: 15px; }
+.fleche-droite { right: 15px; }
+
+/* --- BARRE D'ACTIONS & PILIERS --- */
+.barre-actions {
+    display: flex;
+}
+
+.barre-actions a {
+    display: flex;
+    flex: 1;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    padding: 75px 60px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.bloc-formations {
+    background-color: #f39200;
+    color: #111111;
+}
+
+.bloc-admission {
+    background-color: #0073b7;
+    color: white;
+}
+
+.barre-actions i:first-child {
+    font-size: 38px;
+}
+
+.piliers {
+    display: flex;
+    justify-content: space-around;
+    padding: 45px 0;
+    font-size: 20px;
+    font-weight: 600;
+    border-bottom: 1px solid #eee;
+}
+
+/* --- SECTION ACTUALITÉS & COMMUNIQUÉS --- */
+.section-actus {
+    display: flex;
+    gap: 40px;
+    padding: 50px 60px;
+    background-color: #fff;
+}
+
+.colonne-actualites {
+    flex: 2;
+}
+
+.colonne-actualites h2 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 30px;
+    color: #111;
+}
+
+.grille-articles {
+    display: flex;
+    gap: 30px;
+}
+
+.carte-article {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.carte-article img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.contenu-article {
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contenu-article h3 {
+    font-size: 16px;
+    line-height: 1.4;
+    color: #111;
+}
+
+.date {
+    font-size: 12px;
+    color: #888;
+    font-style: italic;
+}
+
+.contenu-article p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #444;
+}
+
+.lire-suite {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-decoration: none;
+    color: #111;
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.colonne-communiques {
+    flex: 1;
+    border-left: 1px solid #eee;
+    padding-left: 30px;
+}
+
+.colonne-communiques h2 {
+    font-size: 22px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.carte-communique {
+    background-color: #f9f9f9;
+    padding: 20px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.carte-communique a {
+    text-decoration: none;
+    color: #009975;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.centre-lien {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.lien-jaune {
+    color: #e6b800;
+    font-weight: bold;
+    text-decoration: underline;
+    font-size: 15px;
+}
+
+/* --- SECTION UN-CHK EN CHIFFRES --- */
+.titre-chiffres {
+    background-color: #f2f2f2;
+    padding: 40px 60px;
+}
+
+.titre-chiffres h2 {
+    font-size: 36px;
+    font-weight: 800;
+}
+
+.bandeau-couleurs {
+    display: flex;
+}
+
+.bloc-chiffre {
+    flex: 1;
+    padding: 70px 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.bloc-chiffre .nombre {
+    font-size: 64px;
+    font-weight: 900;
+    color: #222;
+}
+
+.bloc-chiffre .label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+.vert { background-color: #008c3a; }
+.jaune { background-color: #ffcc29; }
+.lavande { background-color: #c8cbf2; }
+
+.bandeau-photos {
+    display: flex;
+    height: 320px;
+}
+
+.photo-box {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.photo-box img {
+    height: 95%;
+    object-fit: contain;
+}
+
+.bleu-fonce { background-color: #2b2684; }
+.jaune-vif { background-color: #ffcc00; }
+.lavande-clair { background-color: #c5c8f0; }
+
+.bandeau-stats {
+    display: flex;
+    justify-content: space-around;
+    padding: 50px 40px 20px;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-item .nombre {
+    font-size: 46px;
+    font-weight: 900;
+    color: #222;
+}
+
+.stat-item .label {
+    font-size: 13px;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+/* --- SECTION VIE ESTUDIANTINE --- */
+.vie-estudiantine {
+    display: flex;
+    height: 450px;
+    margin-top: 40px;
+}
+
+.vie-gauche {
+    flex: 1.2;
+    background-color: #008c3a;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    padding: 40px;
+    color: white;
+    overflow: hidden;
+}
+
+.vie-texte {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 80%;
+}
+
+.vie-texte h2 {
+    font-size: 38px;
+}
+
+.vie-texte a {
+    color: white;
+    font-weight: bold;
+}
+
+.vie-gauche img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    height: 95%;
+}
+
+.vie-centre {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.vie-haut {
+    flex: 1;
+    background-color: #c8cbf2;
+    display: flex;
+    align-items: center;
+    padding-left: 60px;
+}
+
+.vie-haut a {
+    text-decoration: none;
+    color: #111;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.vie-bas {
+    flex: 1;
+    background-color: #ffcc29;
+    display: flex;
+    align-items: center;
+    padding: 0 60px;
+}
+
+.vie-bas p {
+    font-size: 28px;
+    font-weight: 800;
+    color: #111;
+}
+
+.vie-droite {
+    flex: 0.6;
+    display: flex;
+    flex-direction: column;
+}
+
+.vie-droite img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+}
+
+/* --- FOOTER --- */
+footer {
+    background-color: #f8f9fa;
+    padding-top: 60px;
+}
+
+.footer-contenu {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 60px 40px;
+    gap: 30px;
+}
+
+.footer-col h4 {
+    color: #0073b7;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li {
+    margin-bottom: 12px;
+}
+
+.footer-col ul a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.footer-col p {
+    font-size: 14px;
+    color: #333;
+    line-height: 1.6;
+    max-width: 260px;
+}
+
+.footer-col .tel {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.footer-social-slogan {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 120px 40px;
+}
+
+.reseaux {
+    display: flex;
+    gap: 15px;
+}
+
+.reseaux a {
+    width: 45px;
+    height: 45px;
+    background-color: #0073b7;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+.slogan {
+    font-family: Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+    color: #222;
+}
+
+.footer-bottom {
+    background-color: #0073b7;
+    color: white;
+padding: 25px 60px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+font-size: 14px;
+}
+.remonter {
+color: #111;
+font-size: 18px;
+}

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Découverte du Sénégal</title>
+    <link rel="stylesheet" href="bootstrap.min.css">
+
+    <style>
+        .bg-custom-dark {
+            background-color: #1f3349;
+        }
+        .hero-section {
+            background: url('baniere.jfif') center/cover no-repeat;
+            padding: 80px 0;
+        }
+        .hero-box {
+            background-color: rgba(20, 35, 50, 0.75);
+            border-radius: 8px;
+        }
+        .card-img-top {
+            height: 180px;
+            object-fit: cover;
+        }
+        .card-dakar { background-color: #e8f5e9; border: none; }
+        .card-lacrose { background-color: #e3f2fd; border: none; }
+        .card-casamance { background-color: #fffde7; border: none; }
+    </style>
+</head>
+<body>
+
+    <!-- 1. BARRE DE NAVIGATION -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-custom-dark py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">📍 Sénégal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link active bg-primary text-white rounded px-3" href="#">Accueil</a>
+                    </li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#">Découvrir</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#">Lieux touristiques</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. BANNIÈRE PRINCIPALE (HERO) -->
+    <header class="hero-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-7 hero-box p-4 p-md-5 text-white">
+                    <h1 class="display-5 fw-bold">Découverte du Sénégal</h1>
+                    <p class="lead mb-4">Un pays riche en culture, en paysages et en hospitalité.</p>
+                    <a href="#" class="btn btn-primary px-4 py-2">Explorer maintenant</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. SECTION DES 3 CARTES -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                
+                <!-- Carte 1 : Dakar -->
+                <div class="col-md-4">
+                    <div class="card h-100 card-dakar p-3 shadow-sm">
+                        <img src="carte1.jpg" class="card-img-top rounded" alt="Dakar">
+                        <div class="card-body px-0 pb-0 d-flex flex-column">
+                            <h5 class="card-title fw-bold">Dakar</h5>
+                            <p class="card-text text-muted small">La capitale du Sénégal, dynamique et moderne, offre un mélange unique de tradition et de modernité.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-success btn-sm">En savoir plus</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte 2 : Le Lac Rose -->
+                <div class="col-md-4">
+                    <div class="card h-100 card-lacrose p-3 shadow-sm">
+                        <img src="carte2.webp" class="card-img-top rounded" alt="Le Lac Rose">
+                        <div class="card-body px-0 pb-0 d-flex flex-column">
+                            <h5 class="card-title fw-bold">Le Lac Rose</h5>
+                            <p class="card-text text-muted small">Célèbre pour ses eaux aux teintes particulières, le Lac Rose est une merveille naturelle du Sénégal.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-primary btn-sm">En savoir plus</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carte 3 : La Casamance -->
+                <div class="col-md-4">
+                    <div class="card h-100 card-casamance p-3 shadow-sm">
+                        <img src="carte3.jfif" class="card-img-top rounded" alt="La Casamance">
+                        <div class="card-body px-0 pb-0 d-flex flex-column">
+                            <h5 class="card-title fw-bold">La Casamance</h5>
+                            <p class="card-text text-muted small">Une région verdoyante connue pour ses paysages, ses traditions et son accueil chaleureux.</p>
+                            <div class="mt-auto">
+                                <a href="#" class="btn btn-warning text-white btn-sm">En savoir plus</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SECTION DES 3 AVANTAGES (ICÔNES) -->
+    <section class="bg-light py-5">
+        <div class="container">
+            <div class="row text-center g-4">
+                <div class="col-md-4">
+                    <div class="fs-2">📷</div>
+                    <h6 class="fw-bold mt-2">Des paysages uniques</h6>
+                    <p class="text-muted small">Plages, lacs, forêts et savanes à couper le souffle.</p>
+                </div>
+                <div class="col-md-4">
+                    <div class="fs-2">👥</div>
+                    <h6 class="fw-bold mt-2">Une culture riche</h6>
+                    <p class="text-muted small">Traditions, musique, gastronomie et artisanat.</p>
+                </div>
+                <div class="col-md-4">
+                    <div class="fs-2">🌿</div>
+                    <h6 class="fw-bold mt-2">Un tourisme durable</h6>
+                    <p class="text-muted small">Découvrir et préserver les richesses du Sénégal.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PIED DE PAGE (FOOTER) -->
+    <footer class="bg-custom-dark text-white py-3">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center small">
+            <div>© 2026 Découverte du Sénégal. Tous droits réservés.</div>
+            <div class="d-flex gap-3 mt-2 mt-md-0">
+                <a href="#" class="text-white text-decoration-underline">Facebook</a>
+                <a href="#" class="text-white text-decoration-underline">Instagram</a>
+                <a href="#" class="text-white text-decoration-underline">YouTube</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
