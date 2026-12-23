@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <!-- Indispensable pour que la page s'adapte aux téléphones -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Découverte du Sénégal</title>
+
+  <!-- 1. Le CSS de Bootstrap (chargé depuis Internet via un CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- 2. Notre CSS personnel, APRÈS Bootstrap pour pouvoir le surcharger -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<!-- Scrollspy : Bootstrap surveille le défilement et met en bleu ("active")
+     le lien du menu (#menu) qui correspond à la section affichée -->
+<body data-bs-spy="scroll" data-bs-target="#menu" tabindex="0">
+
+  <!-- ===================== BARRE DE NAVIGATION ===================== -->
+  <!-- sticky-top : la barre reste collée en haut quand on fait défiler la page -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-marine py-3 sticky-top">
+    <div class="container">
+      <a class="navbar-brand fs-3 fw-bold" href="#accueil">📍 Sénégal</a>
+
+      <!-- Bouton "hamburger" visible uniquement sur petit écran -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+              aria-controls="menu" aria-expanded="false" aria-label="Ouvrir le menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="menu">
+        <!-- ms-auto pousse le menu à droite ; nav-pills donne le fond bleu au lien actif -->
+        <ul class="navbar-nav nav-pills ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link active px-3" href="#accueil">Accueil</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#decouvrir">Découvrir</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#lieux">Lieux touristiques</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#galerie">Galerie</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===================== BANNIÈRE (HERO) ===================== -->
+  <header id="accueil" class="hero d-flex align-items-center">
+    <div class="container">
+      <div class="hero-box text-white rounded-3 p-4 p-md-5">
+        <h1 class="display-4 fw-bold">Découverte du Sénégal</h1>
+        <p class="lead mb-4">Un pays riche en culture, en paysages et en hospitalité.</p>
+        <a href="#lieux" class="btn btn-primary btn-lg">Explorer maintenant</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== LES 3 CARTES ===================== -->
+  <section id="lieux" class="container-fluid px-3 py-4">
+    <!-- row = une ligne ; g-4 = espace entre les colonnes -->
+    <div class="row g-4">
+
+      <!-- col-md-4 : 3 colonnes sur écran moyen et plus, 1 colonne sur téléphone -->
+      <div class="col-md-4">
+        <div class="card h-100 border-0 bg-success-subtle p-3">
+          <img src="https://picsum.photos/seed/dakar/600/330" class="card-img-top rounded" alt="Dakar">
+          <div class="card-body px-0">
+            <h3 class="card-title fw-bold">Dakar</h3>
+            <p class="card-text">La capitale du Sénégal, dynamique et moderne, offre un mélange unique de tradition et de modernité.</p>
+            <a href="https://fr.wikipedia.org/wiki/Dakar" target="_blank" class="btn btn-success">En savoir plus</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 border-0 bg-primary-subtle p-3">
+          <img src="https://picsum.photos/seed/lacrose/600/330" class="card-img-top rounded" alt="Le Lac Rose">
+          <div class="card-body px-0">
+            <h3 class="card-title fw-bold">Le Lac Rose</h3>
+            <p class="card-text">Célèbre pour ses eaux aux teintes particulières, le Lac Rose est une merveille naturelle du Sénégal.</p>
+            <a href="https://fr.wikipedia.org/wiki/Lac_Rose" target="_blank" class="btn btn-primary">En savoir plus</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 border-0 bg-warning-subtle p-3">
+          <img src="https://picsum.photos/seed/casamance/600/330" class="card-img-top rounded" alt="La Casamance">
+          <div class="card-body px-0">
+            <h3 class="card-title fw-bold">La Casamance</h3>
+            <p class="card-text">Une région verdoyante connue pour ses paysages, ses traditions et son accueil chaleureux.</p>
+            <a href="https://fr.wikipedia.org/wiki/Casamance" target="_blank" class="btn btn-warning text-white">En savoir plus</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== GALERIE ===================== -->
+  <section id="galerie" class="container py-5">
+    <!-- Titre de section centré -->
+    <h2 class="text-center fw-bold text-marine mb-2">Galerie</h2>
+    <p class="text-center text-secondary mb-4">Quelques images du Sénégal</p>
+
+    <!-- col-6 : 2 images par ligne sur téléphone ; col-md-4 : 3 par ligne sur écran moyen et plus -->
+    <div class="row g-3">
+      <div class="col-6 col-md-4">
+        <img src="https://picsum.photos/seed/galerie1/600/400" class="img-fluid rounded shadow-sm galerie-img" data-bs-toggle="modal" data-bs-target="#imageModal" alt="Photo 1">
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="https://picsum.photos/seed/galerie2/600/400" class="img-fluid rounded shadow-sm galerie-img" data-bs-toggle="modal" data-bs-target="#imageModal" alt="Photo 2">
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="https://picsum.photos/seed/galerie3/600/400" class="img-fluid rounded shadow-sm galerie-img" data-bs-toggle="modal" data-bs-target="#imageModal" alt="Photo 3">
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="https://picsum.photos/seed/galerie4/600/400" class="img-fluid rounded shadow-sm galerie-img" data-bs-toggle="modal" data-bs-target="#imageModal" alt="Photo 4">
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="https://picsum.photos/seed/galerie5/600/400" class="img-fluid rounded shadow-sm galerie-img" data-bs-toggle="modal" data-bs-target="#imageModal" alt="Photo 5">
+      </div>
+      <div class="col-6 col-md-4">
+        <img src="https://picsum.photos/seed/galerie6/600/400" class="img-fluid rounded shadow-sm galerie-img" data-bs-toggle="modal" data-bs-target="#imageModal" alt="Photo 6">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== POINTS FORTS ===================== -->
+  <section id="decouvrir" class="bg-gris py-5">
+    <div class="container">
+      <div class="row text-center g-4">
+        <div class="col-md-4">
+          <div class="fs-1">📷</div>
+          <h4 class="fw-bold text-marine">Des paysages uniques</h4>
+          <p>Plages, lacs, forêts et savanes à couper le souffle.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="fs-1">👥</div>
+          <h4 class="fw-bold text-marine">Une culture riche</h4>
+          <p>Traditions, musique, gastronomie et artisanat.</p>
+        </div>
+        <div class="col-md-4">
+          <div class="fs-1">🌿</div>
+          <h4 class="fw-bold text-marine">Un tourisme durable</h4>
+          <p>Découvrir et préserver les richesses du Sénégal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PIED DE PAGE ===================== -->
+  <footer id="contact" class="bg-marine text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-around align-items-center gap-2">
+      <p class="mb-0">© 2026 Découverte du Sénégal. Tous droits réservés.</p>
+      <div class="d-flex gap-4">
+        <a href="https://www.facebook.com" target="_blank" class="link-light">Facebook</a>
+        <a href="https://www.instagram.com" target="_blank" class="link-light">Instagram</a>
+        <a href="https://www.youtube.com" target="_blank" class="link-light">YouTube</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MODAL (fenêtre d'agrandissement) ===================== -->
+  <!-- Caché par défaut : Bootstrap l'affiche quand on clique sur une image de la galerie -->
+  <div class="modal fade" id="imageModal" tabindex="-1" aria-labelledby="imageModalTitre" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="imageModalTitre">Photo</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Fermer"></button>
+        </div>
+        <div class="modal-body p-0">
+          <img id="imageModalImg" src="" class="img-fluid w-100" alt="">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Le JavaScript de Bootstrap (nécessaire pour le menu hamburger et le modal) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Notre petit script : met dans le modal l'image sur laquelle on a cliqué -->
+  <script>
+    const modal = document.getElementById('imageModal');
+
+    // "show.bs.modal" = événement envoyé par Bootstrap juste avant d'ouvrir le modal
+    modal.addEventListener('show.bs.modal', function (event) {
+      const imageCliquee = event.relatedTarget;   // l'image qui a déclenché l'ouverture
+
+      document.getElementById('imageModalImg').src = imageCliquee.src;
+      document.getElementById('imageModalImg').alt = imageCliquee.alt;
+      document.getElementById('imageModalTitre').textContent = imageCliquee.alt;
+    });
+
+    // ----- Menu hamburger : le refermer quand on clique sur un lien (utile sur téléphone) -----
+    const menu = document.getElementById('menu');
+    const liensDuMenu = menu.querySelectorAll('.nav-link');
+
+    liensDuMenu.forEach(function (lien) {
+      lien.addEventListener('click', function () {
+        // On ne referme que si le menu est ouvert (classe "show" ajoutée par Bootstrap)
+        if (menu.classList.contains('show')) {
+          bootstrap.Collapse.getOrCreateInstance(menu).hide();
+        }
+      });
+    });
+  </script>
+</body>
+</html>

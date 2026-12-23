@@ -1,0 +1,50 @@
+/* Défilement doux quand on clique sur un lien du menu */
+html {
+  scroll-behavior: smooth;
+  /* La barre de menu étant collée en haut, on laisse 90px d'espace
+     pour qu'elle ne cache pas le titre de la section visée */
+  scroll-padding-top: 90px;
+}
+
+/* Couleurs personnalisées que Bootstrap ne fournit pas */
+
+/* Bleu marine de la barre de navigation et du pied de page */
+.bg-marine {
+  background-color: #1b3350;
+}
+.text-marine {
+  color: #1b3350;
+}
+
+/* Gris bleuté de la section "points forts" */
+.bg-gris {
+  background-color: #eef2f6;
+}
+
+/* Bannière : une image en fond qui couvre toute la largeur */
+.hero {
+  min-height: 400px;
+  background-image: url("https://picsum.photos/seed/fjord/1600/600");
+  background-size: cover;      /* l'image remplit toute la zone */
+  background-position: center; /* centrée */
+}
+
+/* Boîte sombre semi-transparente par-dessus l'image */
+.hero-box {
+  max-width: 920px;
+  background-color: rgba(20, 45, 80, 0.75); /* le dernier chiffre = transparence */
+}
+
+/* Galerie : petit zoom quand la souris passe sur une image */
+.galerie-img {
+  transition: transform 0.3s; /* l'animation dure 0,3 seconde */
+  cursor: pointer;            /* la souris devient une main : on comprend qu'on peut cliquer */
+}
+.galerie-img:hover {
+  transform: scale(1.05);     /* agrandit l'image de 5 % */
+}
+
+/* Liens du menu en blanc */
+.navbar-dark .nav-link {
+  color: #fff;
+}
