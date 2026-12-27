@@ -1,0 +1,190 @@
+/* 1. Réglages de base */
+:root {
+  --blue: #087db2;
+  --navy: #183e50;
+  --orange: #df8127;
+  --red: #bd1728;
+  --green: #13823e;
+  --light: #f7f8fa;
+  --text: #233f4d;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: #fff;
+}
+a { color: inherit; text-decoration: none; }
+button, input { font: inherit; }
+
+/* 2. En-tête et navigation */
+.site-header {
+  min-height: 106px;
+  display: flex;
+  align-items: stretch;
+  gap: 16px;
+  padding: 0 24px 0 5.2%;
+  background: #fff;
+  box-shadow: 0 2px 10px #142b3510;
+  position: relative;
+  z-index: 10;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 0 0 235px;
+  min-width: 190px;
+}
+.brand-mark { display: flex; align-items: center; font-size: 39px; letter-spacing: -10px; font-weight: 700; color: #0084b9; padding-right: 9px; }
+.brand-mark span:last-child { color: #e28a2d; }
+.brand-name { font-size: 10px; line-height: 1.35; color: #555; }
+.brand-name strong { font-size: 9px; color: #4c5d65; }
+.main-nav { display: flex; align-items: stretch; flex: 1; justify-content: center; }
+.nav-link {
+  border: 0; background: transparent; cursor: pointer; color: #222;
+  padding: 0 11px; display: flex; align-items: center; white-space: nowrap;
+  font-size: 11px; font-weight: 700; min-height: 100%;
+}
+.nav-link span { margin-left: 7px; }
+.nav-link:hover, .nav-link:focus-visible { color: var(--blue); }
+.nav-link.active { background: var(--blue); color: #fff; padding: 0 15px; }
+.nav-item { position: relative; display: flex; }
+.dropdown {
+  display: none; position: absolute; top: 100%; left: 0; min-width: 190px;
+  background: white; box-shadow: 0 8px 24px #0002; border-top: 3px solid var(--blue);
+}
+.dropdown a { display: block; padding: 12px 15px; font-size: 13px; }
+.dropdown a:hover { background: #edf7fb; color: var(--blue); }
+.nav-item.open .dropdown { display: block; }
+.header-actions { display: flex; align-items: stretch; margin-left: auto; }
+.menu-button, .search-button { border: 0; background: #faf8f7; padding: 0 14px; font-weight: bold; font-size: 12px; cursor: pointer; }
+.round-icon { display: inline-grid; place-items: center; width: 33px; height: 33px; margin-left: 8px; border-radius: 50%; background: var(--blue); color: white; }
+.search-button { width: 50px; background: #087db2; color: white; font-size: 30px; }
+.mobile-toggle { display: none; }
+.search-panel { display: none; background: #f3f7f9; padding: 18px 6%; }
+.search-panel.show { display: block; }
+.search-panel form { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.search-panel label { font-weight: bold; }
+.search-panel input { flex: 1; min-width: 180px; padding: 10px; border: 1px solid #ccd8dd; border-radius: 4px; }
+.search-panel button { border: 0; background: var(--blue); color: #fff; padding: 11px 18px; border-radius: 4px; cursor: pointer; }
+
+/* 3. Bannière principale */
+.hero {
+  margin: 12px 2% 0 1%;
+  min-height: 435px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(105deg, #fff 0%, #fff 44%, #edf0f2 68%, #f6eee5 100%);
+  isolation: isolate;
+}
+.hero::before {
+  content: ""; position: absolute; width: 52%; height: 150%; top: -60%; left: 35%;
+  background: #f7eee5; border-radius: 48% 0 55% 50%; transform: rotate(-10deg); z-index: -2;
+}
+.hero::after {
+  content: ""; position: absolute; right: 0; top: 0; width: 37%; height: 100%;
+  background: linear-gradient(90deg, #e3e8ebaa, #d6dce0bb 55%, #f8e7d5aa); z-index: -1;
+}
+.side-strip { position: absolute; top: 0; bottom: 0; left: 0; width: 7.2%; display: flex; flex-direction: column; }
+.strip-picture { flex: 1; display: grid; place-items: center; color: white; font-weight: bold; font-size: 10px; writing-mode: vertical-rl; transform: rotate(180deg); letter-spacing: 2px; }
+.strip-one { background: linear-gradient(160deg, #dce5c4, #5a6d4b); }
+.strip-two { background: linear-gradient(160deg, #f5a000, #e56c00); }
+.strip-three { background: linear-gradient(160deg, #173c72, #0666ad); }
+.strip-arrow { position: absolute; bottom: 8px; left: 10px; color: #ffbd16; font-size: 58px; font-weight: bold; }
+.hero-content { position: relative; z-index: 2; width: 60%; padding: 72px 0 32px 15%; }
+.eyebrow { display: none; }
+.hero h1 { color: var(--orange); font-size: clamp(27px, 3.6vw, 48px); line-height: 1.08; margin: 0 0 5px; font-weight: 800; letter-spacing: .4px; }
+.hero h2 { color: #254657; font-size: clamp(15px, 1.8vw, 23px); line-height: 1.35; margin: 0 0 27px; font-weight: 700; }
+.deadline {
+  display: flex; align-items: center; gap: 14px; background: var(--red); color: #fff;
+  border-radius: 16px; padding: 10px 28px; max-width: 545px; font-size: clamp(17px, 2.2vw, 27px);
+  font-weight: 700; font-style: italic; line-height: 1.3; box-shadow: 0 2px 0 #9e1422;
+}
+.calendar-icon { font-style: normal; font-size: 32px; border: 2px solid white; border-radius: 4px; padding: 0 5px; line-height: 1; }
+.phases { font-size: clamp(15px, 1.7vw, 22px); line-height: 1.35; margin: 22px 0 0 13%; }
+.phases strong { font-weight: 400; }
+.hero-art { position: absolute; right: 3%; top: 0; height: 100%; width: 35%; z-index: 0; }
+.art-orb { position: absolute; width: 190px; height: 190px; border-radius: 50%; background: #d4d9dd; top: 12px; right: 25%; opacity: .8; }
+.art-person { position: absolute; width: 220px; height: 310px; right: 19%; bottom: -70px; transform: rotate(-8deg); opacity: .7; }
+.person-head { width: 105px; height: 115px; border-radius: 48% 48% 44% 44%; background: linear-gradient(120deg, #bd9b84, #f0d4bf); margin: 0 auto; }
+.person-body { height: 245px; width: 220px; border-radius: 45% 45% 0 0; background: linear-gradient(110deg, #f9f9f7, #c7d1d6); margin-top: -2px; }
+.hero-logo { position: absolute; top: 45px; right: 0; color: #0785b8; font-size: 27px; font-weight: 800; opacity: .85; }
+.hero-logo span { color: #d88a2b; font-size: 17px; }
+.hero-promo { position: absolute; z-index: 3; right: 2%; bottom: 62px; width: 31%; }
+.online-title { font-size: clamp(20px, 2.5vw, 35px); font-weight: 300; font-style: italic; color: #294857; white-space: nowrap; margin-left: 13%; }
+.online-title strong { background: var(--orange); color: white; padding: 2px 12px; font-size: 1.25em; }
+.online-title span { background: #24485a; color: white; padding: 7px 10px; font-size: .65em; }
+.green-banner { background: var(--green); color: #fff; padding: 10px 20px; margin-top: 8px; font-size: clamp(16px, 2vw, 27px); white-space: nowrap; }
+.green-banner b { float: right; color: #ffc42d; font-size: 1.7em; line-height: .8; }
+.apply-button { display: flex; flex-direction: column; align-items: center; background: #087db2; color: white; width: 75%; margin: 14px auto 0; padding: 5px 8px 9px; font-size: clamp(19px, 2.5vw, 33px); font-weight: 800; text-align: center; }
+.apply-button > span { display: none; }
+.apply-button small { font-size: .52em; font-style: italic; margin-top: 2px; }
+
+/* 4. Blocs de contenu sous la bannière */
+.quick-links { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; padding: 48px 7%; }
+.quick-links article { padding: 25px; border: 1px solid #e6ecef; box-shadow: 0 8px 24px #1b3b4c0c; border-radius: 8px; }
+.quick-icon { color: var(--blue); font-size: 30px; }
+.quick-links h3 { margin: 12px 0 8px; }
+.quick-links p { color: #667983; line-height: 1.5; }
+.quick-links a { color: var(--blue); font-weight: bold; font-size: 14px; }
+footer { background: #173e51; color: white; padding: 30px 7%; text-align: center; }
+.footer-brand { font-size: 25px; font-weight: 800; }
+.footer-brand span { display: block; font-size: 13px; font-weight: 400; margin-top: 4px; }
+footer p, footer small { color: #d4e1e6; }
+
+/* 5. Adaptation aux écrans plus petits */
+@media (max-width: 1100px) {
+  .site-header { padding-left: 3%; gap: 5px; }
+  .brand { flex-basis: 190px; min-width: 175px; }
+  .nav-link { font-size: 9px; padding: 0 7px; }
+  .header-actions .menu-button { padding: 0 7px; }
+  .hero-content { width: 67%; padding-left: 11%; }
+  .hero-promo { width: 32%; right: 1%; }
+  .hero-art { right: 1%; width: 33%; }
+}
+@media (max-width: 780px) {
+  .site-header { min-height: 76px; padding: 0 14px; align-items: center; }
+  .brand { flex: 1; }
+  .brand-mark { font-size: 32px; }
+  .mobile-toggle { display: block; border: 0; background: var(--blue); color: white; padding: 10px 12px; border-radius: 4px; cursor: pointer; }
+  .main-nav { display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; box-shadow: 0 8px 20px #0002; flex-direction: column; align-items: stretch; }
+  .main-nav.show { display: flex; }
+  .nav-link, .nav-link.active { min-height: 44px; padding: 0 18px; justify-content: space-between; font-size: 12px; }
+  .nav-item { display: block; }
+  .dropdown { position: static; box-shadow: none; border-top: 1px solid #e5edf0; padding-left: 15px; }
+  .header-actions { margin-left: 0; }
+  .menu-button { display: none; }
+  .search-button { width: 40px; background: transparent; color: var(--blue); font-size: 28px; }
+  .hero { margin: 8px 8px 0; min-height: 670px; }
+  .side-strip { width: 25px; }
+  .strip-picture { font-size: 6px; }
+  .strip-arrow { left: 1px; font-size: 32px; }
+  .hero-content { width: 100%; padding: 35px 18px 0 42px; }
+  .hero h1 { font-size: clamp(25px, 7vw, 40px); }
+  .hero h2 { font-size: 16px; margin-bottom: 18px; }
+  .deadline { padding: 10px 12px; font-size: 18px; border-radius: 10px; }
+  .calendar-icon { font-size: 24px; }
+  .phases { margin: 18px 0 0 4%; font-size: 16px; }
+  .hero-art { top: auto; bottom: 0; right: 0; height: 235px; width: 60%; }
+  .art-orb { width: 130px; height: 130px; right: 20%; }
+  .art-person { transform: scale(.65) rotate(-8deg); transform-origin: bottom right; right: 10%; bottom: -65px; }
+  .hero-logo { top: 10px; }
+  .hero-promo { width: 83%; left: 13%; right: auto; bottom: 18px; }
+  .online-title { font-size: 19px; margin-left: 0; }
+  .green-banner { font-size: 16px; padding: 8px 12px; }
+  .apply-button { margin-top: 8px; width: 67%; font-size: 21px; padding: 4px; }
+  .quick-links { grid-template-columns: 1fr; padding: 28px 18px; gap: 14px; }
+}
+@media (max-width: 420px) {
+  .brand-name { font-size: 8px; }
+  .brand-name strong { font-size: 7px; }
+  .brand-mark { font-size: 27px; }
+  .hero { min-height: 710px; }
+  .hero-content { padding-right: 12px; }
+  .hero h2 br { display: none; }
+  .online-title { font-size: 16px; }
+  .green-banner { font-size: 14px; }
+}

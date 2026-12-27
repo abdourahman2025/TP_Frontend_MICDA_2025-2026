@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reproduction pédagogique de la page d'accueil de l'UN-CHK en HTML, CSS et JavaScript.">
+  <title>Accueil | UN-CHK — Maquette pédagogique</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Barre de navigation principale -->
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Accueil UN-CHK">
+      <span class="brand-mark"><span>U</span><span>N</span></span>
+      <span class="brand-name">Université numérique<br><strong>CHEIKH HAMIDOU KANE</strong></span>
+    </a>
+
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="#">ACCUEIL</a>
+      <div class="nav-item">
+        <button class="nav-link dropdown-toggle" type="button">INSTITUTION <span>⌄</span></button>
+        <div class="dropdown">
+          <a href="#institution">Présentation</a><a href="#institution">Vision et valeurs</a><a href="#institution">Organisation</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-link dropdown-toggle" type="button">FORMATIONS <span>⌄</span></button>
+        <div class="dropdown">
+          <a href="#formations">Licences</a><a href="#formations">Masters</a><a href="#formations">Formation continue</a>
+        </div>
+      </div>
+      <a class="nav-link" href="#actualites">ACTUALITÉS</a>
+      <div class="nav-item">
+        <button class="nav-link dropdown-toggle" type="button">RECHERCHE <span>⌄</span></button>
+        <div class="dropdown"><a href="#recherche">Recherche scientifique</a><a href="#recherche">Publications</a></div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-link dropdown-toggle" type="button">VIE ÉTUDIANTE <span>⌄</span></button>
+        <div class="dropdown"><a href="#vie-etudiante">Activités</a><a href="#vie-etudiante">Services aux étudiants</a></div>
+      </div>
+      <div class="nav-item">
+        <button class="nav-link dropdown-toggle" type="button">SERVICE À LA COMMUNAUTÉ <span>⌄</span></button>
+        <div class="dropdown"><a href="#communaute">Nos services</a><a href="#communaute">Partenariats</a></div>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <button class="menu-button" id="allMenu">MENU <span class="round-icon">☰</span></button>
+      <button class="search-button" id="searchToggle" aria-label="Afficher la recherche">⌕</button>
+    </div>
+  </header>
+
+  <div class="search-panel" id="searchPanel">
+    <form id="searchForm">
+      <label for="searchInput">Rechercher sur le site</label>
+      <input id="searchInput" type="search" placeholder="Tapez votre recherche…">
+      <button type="submit">Rechercher</button>
+    </form>
+  </div>
+
+  <main>
+    <!-- Bannière principale inspirée de la capture fournie -->
+    <section class="hero" aria-label="Appel à candidatures">
+      <div class="side-strip" aria-hidden="true">
+        <div class="strip-picture strip-one">CAMPUS</div>
+        <div class="strip-picture strip-two">ÉTUDIANTS</div>
+        <div class="strip-picture strip-three">NUMÉRIQUE</div>
+        <span class="strip-arrow">‹</span>
+      </div>
+
+      <div class="hero-art" aria-hidden="true">
+        <div class="art-orb"></div>
+        <div class="art-person">
+          <div class="person-head"></div>
+          <div class="person-body"></div>
+        </div>
+        <div class="hero-logo">UN<span>CHK</span></div>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">UNIVERSITÉ NUMÉRIQUE CHEIKH HAMIDOU KANE</p>
+        <h1>APPEL À CANDIDATURES</h1>
+        <h2>Recrutement d'auditeurs pour la formation continue<br>Année académique 2025/2026</h2>
+
+        <div class="deadline">
+          <span class="calendar-icon" aria-hidden="true">▦</span>
+          <span>Prolongation jusqu'au<br><strong>samedi 03 octobre à 23h59</strong></span>
+        </div>
+
+        <p class="phases"><strong>Phase 1 :</strong> Licence 1 et Master 1<br>
+          <strong>Phase 2 :</strong> Licence 2 et 3, Master 2,<br>Certificats et Capacité 2 en Droit</p>
+      </div>
+
+      <div class="hero-promo">
+        <div class="online-title">FORMATION <strong>100%</strong> <span>en ligne</span></div>
+        <div class="green-banner">Accessible où que vous soyez <b>›</b></div>
+        <a class="apply-button" href="https://admission.unchk.sn/" target="_blank" rel="noreferrer">
+          <span>☞</span> Postulez ici
+          <small>admission.unchk.sn</small>
+        </a>
+      </div>
+    </section>
+
+    <!-- Sections d'exemple pour montrer une page d'accueil complète -->
+    <section class="quick-links" id="formations">
+      <article><span class="quick-icon">▣</span><h3>Nos formations</h3><p>Découvrez les licences, masters et formations continues.</p><a href="https://www.unchk.sn/" target="_blank" rel="noreferrer">En savoir plus →</a></article>
+      <article id="actualites"><span class="quick-icon">▤</span><h3>Actualités</h3><p>Suivez les nouvelles et les événements de l'université.</p><a href="https://www.unchk.sn/actualites/" target="_blank" rel="noreferrer">Lire les actualités →</a></article>
+      <article><span class="quick-icon">▧</span><h3>Admission</h3><p>Consultez les informations et les procédures de candidature.</p><a href="https://admission.unchk.sn/" target="_blank" rel="noreferrer">Accéder à la plateforme →</a></article>
+    </section>
+  </main>
+
+  <footer id="communaute">
+    <div class="footer-brand">UN-CHK <span>Foo nekk foofu la !</span></div>
+    <p>Cité du savoir – Diamniadio, Sénégal · +221 30 108 41 53</p>
+    <small>Maquette réalisée à des fins pédagogiques. Ce site n'est pas le site officiel de l'UN-CHK.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
